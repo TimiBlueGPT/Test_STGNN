@@ -1,0 +1,1378 @@
+loading data....
+loading end....
+
+=== 实验设置 ===
+实验类型: A
+使用GDELT: False
+使用滞后特征: False
+使用物理正则: True
+城市: 东京
+历史窗口长度: 7
+预测窗口长度: 3
+最大epoch数: 50
+独立运行次数: 5
+================
+
+
+=== 运行 1/5 ===
+model constructed begin....
+model constructed end....
+train begin....
+epoch 1, lr 0.001000, loss 4.9840, time 230.5 sec
+step 1, mae: 3.2714, rmse: 9.6154, mape: 0.8562, wape: 2.2919
+step 2, mae: 3.0680, rmse: 9.4140, mape: 0.6644, wape: 2.2068
+step 3, mae: 3.2370, rmse: 9.4820, mape: 0.8408, wape: 2.3879
+average, mae: 3.1925, rmse: 9.5052, mape: 0.7873, wape: 2.2950
+epoch 2, lr 0.001000, loss 4.0968, time 228.4 sec
+step 1, mae: 2.8988, rmse: 8.6222, mape: 0.7028, wape: 2.0309
+step 2, mae: 2.8415, rmse: 8.5140, mape: 0.6944, wape: 2.0439
+step 3, mae: 2.8698, rmse: 8.5584, mape: 0.6490, wape: 2.1170
+average, mae: 2.8703, rmse: 8.5655, mape: 0.6824, wape: 2.0634
+epoch 3, lr 0.001000, loss 3.8991, time 257.3 sec
+step 1, mae: 2.9335, rmse: 8.3262, mape: 0.7495, wape: 2.0551
+step 2, mae: 2.8253, rmse: 8.1268, mape: 0.7319, wape: 2.0322
+step 3, mae: 3.3026, rmse: 8.6905, mape: 0.6610, wape: 2.4363
+average, mae: 3.0179, rmse: 8.3820, mape: 0.7147, wape: 2.1695
+epoch 4, lr 0.001000, loss 4.1401, time 254.2 sec
+step 1, mae: 3.0348, rmse: 8.1413, mape: 0.6066, wape: 2.1261
+step 2, mae: 2.7589, rmse: 7.9238, mape: 0.5314, wape: 1.9845
+step 3, mae: 2.6697, rmse: 7.9178, mape: 0.5958, wape: 1.9695
+average, mae: 2.8238, rmse: 7.9967, mape: 0.5781, wape: 2.0300
+epoch 5, u_mean: -0.0048, u_std: 0.3147, u_spatial_var: 0.0034
+epoch 5, lr 0.001000, loss 3.7803, time 235.4 sec
+step 1, mae: 2.6153, rmse: 7.7831, mape: 0.5671, wape: 1.8323
+step 2, mae: 2.6148, rmse: 7.6932, mape: 0.6318, wape: 1.8808
+step 3, mae: 2.6101, rmse: 7.7812, mape: 0.5509, wape: 1.9255
+average, mae: 2.6134, rmse: 7.7527, mape: 0.5833, wape: 1.8787
+epoch 6, lr 0.001000, loss 3.6895, time 244.5 sec
+step 1, mae: 2.5828, rmse: 7.5732, mape: 0.5278, wape: 1.8095
+step 2, mae: 2.5611, rmse: 7.5794, mape: 0.5184, wape: 1.8422
+step 3, mae: 2.5641, rmse: 7.5279, mape: 0.4981, wape: 1.8915
+average, mae: 2.5695, rmse: 7.5605, mape: 0.5150, wape: 1.8471
+epoch 7, lr 0.001000, loss 3.6523, time 233.5 sec
+step 1, mae: 2.5812, rmse: 7.3623, mape: 0.6555, wape: 1.8083
+step 2, mae: 2.5978, rmse: 7.4835, mape: 0.5764, wape: 1.8686
+step 3, mae: 2.5823, rmse: 7.3654, mape: 0.6042, wape: 1.9050
+average, mae: 2.5871, rmse: 7.4039, mape: 0.6124, wape: 1.8598
+epoch 8, lr 0.001000, loss 3.6286, time 233.0 sec
+step 1, mae: 2.6401, rmse: 7.2008, mape: 0.6326, wape: 1.8496
+step 2, mae: 2.5822, rmse: 7.2109, mape: 0.5675, wape: 1.8573
+step 3, mae: 2.5451, rmse: 7.1497, mape: 0.5663, wape: 1.8775
+average, mae: 2.5898, rmse: 7.1875, mape: 0.5893, wape: 1.8618
+epoch 9, lr 0.001000, loss 3.7223, time 240.0 sec
+step 1, mae: 2.6502, rmse: 7.1956, mape: 0.8200, wape: 1.8567
+step 2, mae: 2.6882, rmse: 7.2390, mape: 0.8351, wape: 1.9336
+step 3, mae: 2.5818, rmse: 7.1577, mape: 0.7225, wape: 1.9046
+average, mae: 2.6405, rmse: 7.1978, mape: 0.7932, wape: 1.8982
+epoch 10, u_mean: 0.0034, u_std: 0.2082, u_spatial_var: 0.0007
+epoch 10, lr 0.001000, loss 3.5694, time 241.3 sec
+step 1, mae: 2.5582, rmse: 7.3331, mape: 0.5609, wape: 1.7923
+step 2, mae: 2.5687, rmse: 7.3579, mape: 0.5657, wape: 1.8477
+step 3, mae: 2.4895, rmse: 7.2140, mape: 0.5058, wape: 1.8365
+average, mae: 2.5393, rmse: 7.3027, mape: 0.5445, wape: 1.8254
+epoch 11, lr 0.001000, loss 3.6701, time 236.7 sec
+step 1, mae: 2.5436, rmse: 7.1857, mape: 0.5296, wape: 1.7820
+step 2, mae: 2.5554, rmse: 7.2330, mape: 0.5292, wape: 1.8381
+step 3, mae: 2.4587, rmse: 7.1069, mape: 0.5362, wape: 1.8138
+average, mae: 2.5198, rmse: 7.1759, mape: 0.5316, wape: 1.8114
+epoch 12, lr 0.001000, loss 3.6317, time 235.7 sec
+step 1, mae: 2.5823, rmse: 7.0701, mape: 0.5691, wape: 1.8092
+step 2, mae: 2.5395, rmse: 7.0463, mape: 0.5691, wape: 1.8267
+step 3, mae: 2.6736, rmse: 7.0771, mape: 0.6434, wape: 1.9723
+average, mae: 2.5979, rmse: 7.0644, mape: 0.5933, wape: 1.8676
+epoch 13, lr 0.001000, loss 3.6355, time 230.9 sec
+step 1, mae: 2.5450, rmse: 7.0035, mape: 0.7156, wape: 1.7830
+step 2, mae: 2.5422, rmse: 7.0239, mape: 0.7003, wape: 1.8286
+step 3, mae: 2.4812, rmse: 7.0559, mape: 0.6057, wape: 1.8304
+average, mae: 2.5232, rmse: 7.0274, mape: 0.6746, wape: 1.8139
+epoch 14, lr 0.001000, loss 3.6376, time 241.0 sec
+step 1, mae: 2.4746, rmse: 7.0227, mape: 0.4981, wape: 1.7337
+step 2, mae: 2.4399, rmse: 6.9779, mape: 0.5177, wape: 1.7550
+step 3, mae: 2.4056, rmse: 6.8861, mape: 0.5551, wape: 1.7746
+average, mae: 2.4406, rmse: 6.9634, mape: 0.5232, wape: 1.7545
+epoch 15, u_mean: 0.0130, u_std: 0.1094, u_spatial_var: 0.0001
+epoch 15, lr 0.001000, loss 3.6676, time 240.7 sec
+step 1, mae: 2.5318, rmse: 6.9489, mape: 0.7283, wape: 1.7737
+step 2, mae: 2.5595, rmse: 6.9240, mape: 0.7729, wape: 1.8410
+step 3, mae: 2.5785, rmse: 6.8553, mape: 0.8299, wape: 1.9022
+average, mae: 2.5562, rmse: 6.9102, mape: 0.7763, wape: 1.8376
+epoch 16, lr 0.001000, loss 3.5241, time 240.0 sec
+step 1, mae: 2.4144, rmse: 6.8269, mape: 0.6042, wape: 1.6915
+step 2, mae: 2.4636, rmse: 6.8691, mape: 0.6460, wape: 1.7720
+step 3, mae: 2.4557, rmse: 6.7924, mape: 0.6725, wape: 1.8116
+average, mae: 2.4442, rmse: 6.8297, mape: 0.6404, wape: 1.7571
+epoch 17, lr 0.001000, loss 3.5505, time 244.2 sec
+step 1, mae: 2.9987, rmse: 6.9341, mape: 0.8936, wape: 2.1008
+step 2, mae: 2.9228, rmse: 6.9706, mape: 0.8273, wape: 2.1024
+step 3, mae: 2.9943, rmse: 6.9944, mape: 0.8681, wape: 2.2089
+average, mae: 2.9720, rmse: 6.9660, mape: 0.8632, wape: 2.1365
+epoch 18, lr 0.001000, loss 4.7383, time 269.8 sec
+step 1, mae: 2.4469, rmse: 6.8151, mape: 0.6100, wape: 1.7143
+step 2, mae: 2.4724, rmse: 6.9340, mape: 0.5778, wape: 1.7783
+step 3, mae: 2.4990, rmse: 6.8600, mape: 0.6908, wape: 1.8435
+average, mae: 2.4724, rmse: 6.8695, mape: 0.6257, wape: 1.7773
+epoch 19, lr 0.001000, loss 3.5109, time 277.6 sec
+step 1, mae: 2.5143, rmse: 7.0202, mape: 0.5174, wape: 1.7615
+step 2, mae: 2.6108, rmse: 7.0909, mape: 0.5329, wape: 1.8780
+step 3, mae: 2.4679, rmse: 6.9761, mape: 0.5142, wape: 1.8206
+average, mae: 2.5313, rmse: 7.0295, mape: 0.5215, wape: 1.8197
+epoch 20, u_mean: -0.0107, u_std: 0.3511, u_spatial_var: 0.0005
+epoch 20, lr 0.001000, loss 3.6163, time 259.2 sec
+step 1, mae: 2.4034, rmse: 6.6916, mape: 0.5937, wape: 1.6838
+step 2, mae: 2.4378, rmse: 6.7941, mape: 0.5465, wape: 1.7535
+step 3, mae: 2.4281, rmse: 6.7578, mape: 0.5508, wape: 1.7912
+average, mae: 2.4229, rmse: 6.7475, mape: 0.5640, wape: 1.7418
+epoch 21, lr 0.001000, loss 4.0447, time 249.9 sec
+step 1, mae: 2.9412, rmse: 7.3139, mape: 1.0299, wape: 2.0606
+step 2, mae: 3.0506, rmse: 7.4665, mape: 1.0705, wape: 2.1943
+step 3, mae: 2.9637, rmse: 7.3438, mape: 1.0263, wape: 2.1863
+average, mae: 2.9850, rmse: 7.3747, mape: 1.0422, wape: 2.1458
+epoch 22, lr 0.001000, loss 3.7686, time 242.6 sec
+step 1, mae: 2.7205, rmse: 7.1967, mape: 0.8501, wape: 1.9060
+step 2, mae: 2.7246, rmse: 7.1231, mape: 0.8658, wape: 1.9598
+step 3, mae: 2.8194, rmse: 7.1284, mape: 0.9926, wape: 2.0799
+average, mae: 2.7542, rmse: 7.1500, mape: 0.9018, wape: 1.9799
+epoch 23, lr 0.001000, loss 3.7089, time 240.8 sec
+step 1, mae: 2.6054, rmse: 7.1448, mape: 0.7237, wape: 1.8253
+step 2, mae: 2.5940, rmse: 7.1622, mape: 0.6825, wape: 1.8659
+step 3, mae: 2.5460, rmse: 7.0158, mape: 0.6718, wape: 1.8782
+average, mae: 2.5822, rmse: 7.1088, mape: 0.6930, wape: 1.8563
+epoch 24, lr 0.001000, loss 3.5944, time 242.8 sec
+step 1, mae: 2.5707, rmse: 7.2427, mape: 0.4709, wape: 1.8010
+step 2, mae: 2.6451, rmse: 7.3634, mape: 0.4788, wape: 1.9026
+step 3, mae: 2.5150, rmse: 7.1201, mape: 0.4827, wape: 1.8553
+average, mae: 2.5773, rmse: 7.2435, mape: 0.4774, wape: 1.8527
+epoch 25, u_mean: -0.0091, u_std: 0.3283, u_spatial_var: 0.0005
+epoch 25, lr 0.001000, loss 3.6953, time 243.9 sec
+step 1, mae: 2.6741, rmse: 7.7761, mape: 0.5394, wape: 1.8735
+step 2, mae: 2.7379, rmse: 7.8021, mape: 0.6074, wape: 1.9694
+step 3, mae: 2.6433, rmse: 7.6392, mape: 0.5802, wape: 1.9500
+average, mae: 2.6853, rmse: 7.7404, mape: 0.5753, wape: 1.9304
+epoch 26, lr 0.001000, loss 3.7106, time 243.8 sec
+step 1, mae: 2.5941, rmse: 7.2167, mape: 0.7290, wape: 1.8174
+step 2, mae: 2.6386, rmse: 7.2872, mape: 0.7471, wape: 1.8979
+step 3, mae: 2.6972, rmse: 7.3317, mape: 0.8428, wape: 1.9897
+average, mae: 2.6426, rmse: 7.2778, mape: 0.7722, wape: 1.8997
+epoch 27, lr 0.000100, loss 3.5939, time 244.3 sec
+step 1, mae: 2.5189, rmse: 7.2260, mape: 0.5996, wape: 1.7647
+step 2, mae: 2.5629, rmse: 7.3128, mape: 0.6064, wape: 1.8435
+step 3, mae: 2.5820, rmse: 7.3426, mape: 0.6657, wape: 1.9048
+average, mae: 2.5541, rmse: 7.2931, mape: 0.6234, wape: 1.8361
+epoch 28, lr 0.000100, loss 3.5764, time 244.6 sec
+step 1, mae: 2.5006, rmse: 7.1882, mape: 0.5794, wape: 1.7519
+step 2, mae: 2.5491, rmse: 7.2741, mape: 0.5961, wape: 1.8335
+step 3, mae: 2.5515, rmse: 7.3261, mape: 0.6201, wape: 1.8823
+average, mae: 2.5334, rmse: 7.2620, mape: 0.5982, wape: 1.8212
+epoch 29, lr 0.000100, loss 3.5497, time 247.4 sec
+step 1, mae: 2.5444, rmse: 7.1821, mape: 0.5417, wape: 1.7826
+step 2, mae: 2.5792, rmse: 7.2545, mape: 0.5523, wape: 1.8552
+step 3, mae: 2.5412, rmse: 7.3054, mape: 0.5324, wape: 1.8746
+average, mae: 2.5549, rmse: 7.2466, mape: 0.5422, wape: 1.8367
+epoch 30, u_mean: -0.0105, u_std: 0.3379, u_spatial_var: 0.0018
+epoch 30, lr 0.000100, loss 3.5397, time 238.3 sec
+step 1, mae: 2.4994, rmse: 7.2001, mape: 0.5341, wape: 1.7510
+step 2, mae: 2.5505, rmse: 7.2756, mape: 0.5666, wape: 1.8345
+step 3, mae: 2.5444, rmse: 7.3234, mape: 0.5892, wape: 1.8770
+average, mae: 2.5311, rmse: 7.2656, mape: 0.5629, wape: 1.8195
+epoch 31, lr 0.000100, loss 3.5238, time 240.4 sec
+step 1, mae: 2.4816, rmse: 7.1021, mape: 0.5370, wape: 1.7386
+step 2, mae: 2.5334, rmse: 7.1931, mape: 0.5602, wape: 1.8222
+step 3, mae: 2.5180, rmse: 7.2511, mape: 0.5575, wape: 1.8576
+average, mae: 2.5107, rmse: 7.1813, mape: 0.5514, wape: 1.8049
+epoch 32, lr 0.000100, loss 3.5588, time 243.0 sec
+step 1, mae: 2.4841, rmse: 7.1310, mape: 0.5212, wape: 1.7403
+step 2, mae: 2.5406, rmse: 7.2216, mape: 0.5401, wape: 1.8274
+step 3, mae: 2.5202, rmse: 7.2651, mape: 0.5426, wape: 1.8591
+average, mae: 2.5147, rmse: 7.2052, mape: 0.5345, wape: 1.8077
+epoch 33, lr 0.000010, loss 3.4974, time 233.5 sec
+step 1, mae: 2.4774, rmse: 7.1217, mape: 0.5331, wape: 1.7357
+step 2, mae: 2.5313, rmse: 7.2103, mape: 0.5518, wape: 1.8207
+step 3, mae: 2.5192, rmse: 7.2516, mape: 0.5651, wape: 1.8584
+average, mae: 2.5090, rmse: 7.1938, mape: 0.5498, wape: 1.8036
+epoch 34, lr 0.000010, loss 3.5227, time 227.6 sec
+step 1, mae: 2.4772, rmse: 7.1209, mape: 0.5358, wape: 1.7355
+step 2, mae: 2.5304, rmse: 7.2068, mape: 0.5581, wape: 1.8201
+step 3, mae: 2.5229, rmse: 7.2461, mape: 0.5786, wape: 1.8611
+average, mae: 2.5098, rmse: 7.1906, mape: 0.5572, wape: 1.8042
+epoch 35, u_mean: -0.0057, u_std: 0.3248, u_spatial_var: 0.0018
+epoch 35, lr 0.000010, loss 3.5070, time 227.4 sec
+step 1, mae: 2.4770, rmse: 7.1187, mape: 0.5297, wape: 1.7353
+step 2, mae: 2.5305, rmse: 7.2061, mape: 0.5524, wape: 1.8202
+step 3, mae: 2.5187, rmse: 7.2468, mape: 0.5667, wape: 1.8581
+average, mae: 2.5084, rmse: 7.1898, mape: 0.5493, wape: 1.8032
+epoch 36, lr 0.000010, loss 3.5097, time 226.9 sec
+step 1, mae: 2.4743, rmse: 7.1094, mape: 0.5341, wape: 1.7335
+step 2, mae: 2.5291, rmse: 7.1995, mape: 0.5573, wape: 1.8191
+step 3, mae: 2.5187, rmse: 7.2415, mape: 0.5705, wape: 1.8580
+average, mae: 2.5070, rmse: 7.1827, mape: 0.5537, wape: 1.8022
+epoch 37, lr 0.000010, loss 3.5313, time 227.2 sec
+step 1, mae: 2.4721, rmse: 7.1001, mape: 0.5378, wape: 1.7319
+step 2, mae: 2.5274, rmse: 7.1902, mape: 0.5622, wape: 1.8179
+step 3, mae: 2.5187, rmse: 7.2315, mape: 0.5775, wape: 1.8581
+average, mae: 2.5057, rmse: 7.1732, mape: 0.5589, wape: 1.8013
+epoch 38, lr 0.000010, loss 3.5139, time 226.9 sec
+step 1, mae: 2.4720, rmse: 7.0986, mape: 0.5330, wape: 1.7319
+step 2, mae: 2.5263, rmse: 7.1871, mape: 0.5592, wape: 1.8172
+step 3, mae: 2.5165, rmse: 7.2276, mape: 0.5738, wape: 1.8564
+average, mae: 2.5046, rmse: 7.1704, mape: 0.5550, wape: 1.8005
+epoch 39, lr 0.000002, loss 3.5103, time 226.5 sec
+step 1, mae: 2.4724, rmse: 7.0989, mape: 0.5316, wape: 1.7322
+step 2, mae: 2.5266, rmse: 7.1877, mape: 0.5578, wape: 1.8174
+step 3, mae: 2.5157, rmse: 7.2283, mape: 0.5708, wape: 1.8558
+average, mae: 2.5046, rmse: 7.1709, mape: 0.5532, wape: 1.8005
+epoch 40, u_mean: 0.0139, u_std: 0.2117, u_spatial_var: 0.0024
+epoch 40, lr 0.000002, loss 3.5080, time 227.0 sec
+step 1, mae: 2.4715, rmse: 7.0969, mape: 0.5339, wape: 1.7315
+step 2, mae: 2.5261, rmse: 7.1854, mape: 0.5607, wape: 1.8170
+step 3, mae: 2.5168, rmse: 7.2254, mape: 0.5758, wape: 1.8566
+average, mae: 2.5045, rmse: 7.1685, mape: 0.5565, wape: 1.8004
+epoch 41, lr 0.000002, loss 3.5104, time 226.8 sec
+step 1, mae: 2.4717, rmse: 7.0970, mape: 0.5329, wape: 1.7316
+step 2, mae: 2.5262, rmse: 7.1859, mape: 0.5596, wape: 1.8171
+step 3, mae: 2.5164, rmse: 7.2260, mape: 0.5742, wape: 1.8563
+average, mae: 2.5044, rmse: 7.1689, mape: 0.5553, wape: 1.8004
+epoch 42, lr 0.000002, loss 3.5050, time 227.3 sec
+step 1, mae: 2.4714, rmse: 7.0965, mape: 0.5337, wape: 1.7315
+step 2, mae: 2.5261, rmse: 7.1851, mape: 0.5607, wape: 1.8170
+step 3, mae: 2.5167, rmse: 7.2253, mape: 0.5755, wape: 1.8566
+average, mae: 2.5044, rmse: 7.1682, mape: 0.5563, wape: 1.8003
+epoch 43, lr 0.000002, loss 3.5136, time 226.8 sec
+step 1, mae: 2.4706, rmse: 7.0933, mape: 0.5365, wape: 1.7308
+step 2, mae: 2.5258, rmse: 7.1824, mape: 0.5641, wape: 1.8168
+step 3, mae: 2.5178, rmse: 7.2226, mape: 0.5799, wape: 1.8573
+average, mae: 2.5044, rmse: 7.1654, mape: 0.5599, wape: 1.8003
+epoch 44, lr 0.000002, loss 3.5024, time 226.7 sec
+step 1, mae: 2.4703, rmse: 7.0920, mape: 0.5363, wape: 1.7306
+step 2, mae: 2.5255, rmse: 7.1809, mape: 0.5641, wape: 1.8166
+step 3, mae: 2.5173, rmse: 7.2210, mape: 0.5798, wape: 1.8570
+average, mae: 2.5040, rmse: 7.1639, mape: 0.5597, wape: 1.8000
+epoch 45, u_mean: -0.0189, u_std: 0.3914, u_spatial_var: 0.0016
+epoch 45, lr 0.000002, loss 3.5169, time 226.8 sec
+step 1, mae: 2.4709, rmse: 7.0941, mape: 0.5334, wape: 1.7311
+step 2, mae: 2.5255, rmse: 7.1829, mape: 0.5608, wape: 1.8166
+step 3, mae: 2.5159, rmse: 7.2229, mape: 0.5749, wape: 1.8560
+average, mae: 2.5038, rmse: 7.1659, mape: 0.5561, wape: 1.7999
+epoch 46, lr 0.000002, loss 3.5113, time 226.7 sec
+step 1, mae: 2.4710, rmse: 7.0942, mape: 0.5331, wape: 1.7311
+step 2, mae: 2.5256, rmse: 7.1830, mape: 0.5606, wape: 1.8166
+step 3, mae: 2.5159, rmse: 7.2233, mape: 0.5746, wape: 1.8560
+average, mae: 2.5038, rmse: 7.1661, mape: 0.5558, wape: 1.7999
+epoch 47, lr 0.000002, loss 3.5131, time 226.6 sec
+step 1, mae: 2.4710, rmse: 7.0946, mape: 0.5328, wape: 1.7312
+step 2, mae: 2.5256, rmse: 7.1832, mape: 0.5607, wape: 1.8166
+step 3, mae: 2.5160, rmse: 7.2233, mape: 0.5746, wape: 1.8560
+average, mae: 2.5038, rmse: 7.1663, mape: 0.5557, wape: 1.8000
+epoch 48, lr 0.000002, loss 3.5361, time 226.4 sec
+step 1, mae: 2.4707, rmse: 7.0937, mape: 0.5337, wape: 1.7309
+step 2, mae: 2.5255, rmse: 7.1825, mape: 0.5616, wape: 1.8166
+step 3, mae: 2.5164, rmse: 7.2223, mape: 0.5762, wape: 1.8563
+average, mae: 2.5038, rmse: 7.1654, mape: 0.5569, wape: 1.7999
+epoch 49, lr 0.000002, loss 3.4907, time 226.9 sec
+step 1, mae: 2.4715, rmse: 7.0955, mape: 0.5315, wape: 1.7315
+step 2, mae: 2.5257, rmse: 7.1841, mape: 0.5591, wape: 1.8167
+step 3, mae: 2.5155, rmse: 7.2238, mape: 0.5728, wape: 1.8557
+average, mae: 2.5039, rmse: 7.1670, mape: 0.5541, wape: 1.8000
+epoch 50, u_mean: -0.0080, u_std: 0.3408, u_spatial_var: 0.0022
+epoch 50, lr 0.000002, loss 3.5279, time 227.5 sec
+step 1, mae: 2.4718, rmse: 7.0962, mape: 0.5310, wape: 1.7317
+step 2, mae: 2.5260, rmse: 7.1850, mape: 0.5586, wape: 1.8169
+step 3, mae: 2.5155, rmse: 7.2250, mape: 0.5717, wape: 1.8557
+average, mae: 2.5041, rmse: 7.1680, mape: 0.5535, wape: 1.8001
+train end....
+step 1, mae: 2.4034, rmse: 6.6916, mape: 0.5937, wape: 1.6838
+step 2, mae: 2.4378, rmse: 6.7941, mape: 0.5465, wape: 1.7535
+step 3, mae: 2.4281, rmse: 6.7578, mape: 0.5508, wape: 1.7912
+average, mae: 2.4229, rmse: 6.7475, mape: 0.5640, wape: 1.7418
+
+=== 运行 2/5 ===
+model constructed begin....
+model constructed end....
+train begin....
+epoch 1, lr 0.001000, loss 4.2809, time 221.1 sec
+step 1, mae: 2.8316, rmse: 8.5738, mape: 0.5401, wape: 1.9838
+step 2, mae: 2.8147, rmse: 8.5661, mape: 0.5499, wape: 2.0246
+step 3, mae: 3.0413, rmse: 8.7287, mape: 0.5475, wape: 2.2436
+average, mae: 2.8944, rmse: 8.6221, mape: 0.5457, wape: 2.0807
+epoch 2, lr 0.001000, loss 3.8270, time 221.5 sec
+step 1, mae: 2.5473, rmse: 7.9614, mape: 0.5107, wape: 1.7846
+step 2, mae: 2.6263, rmse: 7.8347, mape: 0.6671, wape: 1.8891
+step 3, mae: 2.6568, rmse: 7.8725, mape: 0.6632, wape: 1.9599
+average, mae: 2.6093, rmse: 7.8904, mape: 0.6125, wape: 1.8758
+epoch 3, lr 0.001000, loss 3.6632, time 221.8 sec
+step 1, mae: 2.6382, rmse: 7.5160, mape: 0.5671, wape: 1.8483
+step 2, mae: 2.6684, rmse: 7.6154, mape: 0.5571, wape: 1.9193
+step 3, mae: 2.7140, rmse: 7.6119, mape: 0.6053, wape: 2.0021
+average, mae: 2.6730, rmse: 7.5805, mape: 0.5763, wape: 1.9215
+epoch 4, lr 0.001000, loss 3.6458, time 221.8 sec
+step 1, mae: 2.5103, rmse: 7.1452, mape: 0.7661, wape: 1.7587
+step 2, mae: 2.6193, rmse: 7.2772, mape: 0.8419, wape: 1.8840
+step 3, mae: 2.6425, rmse: 7.3934, mape: 0.7994, wape: 1.9494
+average, mae: 2.5897, rmse: 7.2709, mape: 0.8022, wape: 1.8617
+epoch 5, u_mean: 0.0120, u_std: 0.1166, u_spatial_var: 0.0097
+epoch 5, lr 0.001000, loss 3.6190, time 221.8 sec
+step 1, mae: 2.5404, rmse: 7.6085, mape: 0.5041, wape: 1.7797
+step 2, mae: 2.5819, rmse: 7.7063, mape: 0.4342, wape: 1.8571
+step 3, mae: 2.7852, rmse: 7.8656, mape: 0.4946, wape: 2.0546
+average, mae: 2.6341, rmse: 7.7257, mape: 0.4778, wape: 1.8936
+epoch 6, lr 0.001000, loss 3.5748, time 226.4 sec
+step 1, mae: 2.4415, rmse: 7.0842, mape: 0.5089, wape: 1.7105
+step 2, mae: 2.4976, rmse: 7.2563, mape: 0.5184, wape: 1.7965
+step 3, mae: 2.4677, rmse: 7.2456, mape: 0.5787, wape: 1.8204
+average, mae: 2.4687, rmse: 7.1946, mape: 0.5348, wape: 1.7747
+epoch 7, lr 0.001000, loss 3.5465, time 226.6 sec
+step 1, mae: 2.3379, rmse: 7.0853, mape: 0.4781, wape: 1.6379
+step 2, mae: 2.4047, rmse: 7.1836, mape: 0.4818, wape: 1.7297
+step 3, mae: 2.4584, rmse: 7.2677, mape: 0.5475, wape: 1.8135
+average, mae: 2.3994, rmse: 7.1779, mape: 0.5020, wape: 1.7249
+epoch 8, lr 0.001000, loss 3.5724, time 227.3 sec
+step 1, mae: 2.4898, rmse: 7.1883, mape: 0.6557, wape: 1.7443
+step 2, mae: 2.5417, rmse: 7.3647, mape: 0.6581, wape: 1.8282
+step 3, mae: 2.5533, rmse: 7.3148, mape: 0.6647, wape: 1.8836
+average, mae: 2.5278, rmse: 7.2887, mape: 0.6594, wape: 1.8172
+epoch 9, lr 0.001000, loss 3.5079, time 226.7 sec
+step 1, mae: 2.4515, rmse: 7.1192, mape: 0.4772, wape: 1.7175
+step 2, mae: 2.3986, rmse: 7.1223, mape: 0.4771, wape: 1.7253
+step 3, mae: 2.4145, rmse: 7.1459, mape: 0.5299, wape: 1.7812
+average, mae: 2.4219, rmse: 7.1290, mape: 0.4944, wape: 1.7410
+epoch 10, u_mean: 0.0062, u_std: 0.1150, u_spatial_var: 0.0082
+epoch 10, lr 0.001000, loss 3.7588, time 227.0 sec
+step 1, mae: 2.3019, rmse: 6.8685, mape: 0.5420, wape: 1.6127
+step 2, mae: 2.4250, rmse: 6.9759, mape: 0.6694, wape: 1.7443
+step 3, mae: 2.4865, rmse: 7.0886, mape: 0.6907, wape: 1.8343
+average, mae: 2.4031, rmse: 6.9767, mape: 0.6329, wape: 1.7275
+epoch 11, lr 0.001000, loss 3.4765, time 226.9 sec
+step 1, mae: 2.5585, rmse: 6.9072, mape: 0.6080, wape: 1.7925
+step 2, mae: 2.5610, rmse: 7.0641, mape: 0.5800, wape: 1.8421
+step 3, mae: 2.5079, rmse: 7.1511, mape: 0.5325, wape: 1.8501
+average, mae: 2.5428, rmse: 7.0398, mape: 0.5740, wape: 1.8280
+epoch 12, lr 0.001000, loss 3.5763, time 227.0 sec
+step 1, mae: 2.4367, rmse: 7.1313, mape: 0.4798, wape: 1.7071
+step 2, mae: 2.5240, rmse: 7.2437, mape: 0.5057, wape: 1.8155
+step 3, mae: 2.4540, rmse: 7.1597, mape: 0.5155, wape: 1.8103
+average, mae: 2.4714, rmse: 7.1781, mape: 0.5001, wape: 1.7766
+epoch 13, lr 0.001000, loss 3.5389, time 226.9 sec
+step 1, mae: 2.2712, rmse: 6.7707, mape: 0.4611, wape: 1.5912
+step 2, mae: 2.3453, rmse: 6.8961, mape: 0.5268, wape: 1.6869
+step 3, mae: 2.4473, rmse: 6.9821, mape: 0.6559, wape: 1.8054
+average, mae: 2.3533, rmse: 6.8820, mape: 0.5466, wape: 1.6917
+epoch 14, lr 0.001000, loss 3.5185, time 226.5 sec
+step 1, mae: 2.3642, rmse: 6.5092, mape: 0.7467, wape: 1.6564
+step 2, mae: 2.5255, rmse: 6.6893, mape: 0.8593, wape: 1.8165
+step 3, mae: 2.5703, rmse: 6.8090, mape: 0.8864, wape: 1.8961
+average, mae: 2.4852, rmse: 6.6681, mape: 0.8298, wape: 1.7865
+epoch 15, u_mean: 0.0007, u_std: 0.1060, u_spatial_var: 0.0056
+epoch 15, lr 0.001000, loss 3.5320, time 226.4 sec
+step 1, mae: 2.3151, rmse: 6.5980, mape: 0.5036, wape: 1.6219
+step 2, mae: 2.3851, rmse: 6.7273, mape: 0.5198, wape: 1.7156
+step 3, mae: 2.4859, rmse: 6.8864, mape: 0.5540, wape: 1.8338
+average, mae: 2.3941, rmse: 6.7362, mape: 0.5254, wape: 1.7211
+epoch 16, lr 0.001000, loss 3.4200, time 227.3 sec
+step 1, mae: 2.3202, rmse: 6.4541, mape: 0.6969, wape: 1.6255
+step 2, mae: 2.3845, rmse: 6.6210, mape: 0.7018, wape: 1.7151
+step 3, mae: 2.3820, rmse: 6.7720, mape: 0.6322, wape: 1.7572
+average, mae: 2.3618, rmse: 6.6147, mape: 0.6774, wape: 1.6978
+epoch 17, lr 0.001000, loss 3.4225, time 226.7 sec
+step 1, mae: 2.2195, rmse: 6.4126, mape: 0.5149, wape: 1.5549
+step 2, mae: 2.3051, rmse: 6.5754, mape: 0.5596, wape: 1.6580
+step 3, mae: 2.3855, rmse: 6.7007, mape: 0.5730, wape: 1.7598
+average, mae: 2.3021, rmse: 6.5619, mape: 0.5487, wape: 1.6550
+epoch 18, lr 0.001000, loss 3.4533, time 227.1 sec
+step 1, mae: 2.4112, rmse: 6.3585, mape: 0.8278, wape: 1.6893
+step 2, mae: 2.5183, rmse: 6.5262, mape: 0.8851, wape: 1.8114
+step 3, mae: 2.6024, rmse: 6.6891, mape: 0.9447, wape: 1.9198
+average, mae: 2.5093, rmse: 6.5236, mape: 0.8850, wape: 1.8038
+epoch 19, lr 0.001000, loss 3.3769, time 226.6 sec
+step 1, mae: 2.3141, rmse: 6.5494, mape: 0.4777, wape: 1.6212
+step 2, mae: 2.3018, rmse: 6.6259, mape: 0.4913, wape: 1.6556
+step 3, mae: 2.4109, rmse: 6.9604, mape: 0.4952, wape: 1.7785
+average, mae: 2.3416, rmse: 6.7114, mape: 0.4879, wape: 1.6833
+epoch 20, u_mean: -0.0077, u_std: 0.1152, u_spatial_var: 0.0038
+epoch 20, lr 0.001000, loss 3.3570, time 226.8 sec
+step 1, mae: 2.2129, rmse: 6.3565, mape: 0.4857, wape: 1.5503
+step 2, mae: 2.3030, rmse: 6.5157, mape: 0.5319, wape: 1.6565
+step 3, mae: 2.3359, rmse: 6.7281, mape: 0.5624, wape: 1.7232
+average, mae: 2.2830, rmse: 6.5326, mape: 0.5261, wape: 1.6412
+epoch 21, lr 0.001000, loss 3.5397, time 226.9 sec
+step 1, mae: 2.1906, rmse: 6.1792, mape: 0.5782, wape: 1.5347
+step 2, mae: 2.2852, rmse: 6.3744, mape: 0.6147, wape: 1.6437
+step 3, mae: 2.3256, rmse: 6.5986, mape: 0.6115, wape: 1.7156
+average, mae: 2.2662, rmse: 6.3833, mape: 0.6012, wape: 1.6291
+epoch 22, lr 0.001000, loss 3.4171, time 226.7 sec
+step 1, mae: 2.1937, rmse: 6.1438, mape: 0.5645, wape: 1.5369
+step 2, mae: 2.3204, rmse: 6.4147, mape: 0.5516, wape: 1.6690
+step 3, mae: 2.3388, rmse: 6.6076, mape: 0.5802, wape: 1.7253
+average, mae: 2.2832, rmse: 6.3882, mape: 0.5653, wape: 1.6413
+epoch 23, lr 0.001000, loss 3.3592, time 226.9 sec
+step 1, mae: 2.5433, rmse: 6.2185, mape: 0.9713, wape: 1.7818
+step 2, mae: 2.4758, rmse: 6.4360, mape: 0.8193, wape: 1.7808
+step 3, mae: 2.5123, rmse: 6.6446, mape: 0.8365, wape: 1.8534
+average, mae: 2.5107, rmse: 6.4323, mape: 0.8767, wape: 1.8049
+epoch 24, lr 0.001000, loss 3.6279, time 226.9 sec
+step 1, mae: 2.3722, rmse: 6.2445, mape: 0.7847, wape: 1.6619
+step 2, mae: 2.4271, rmse: 6.5732, mape: 0.7359, wape: 1.7458
+step 3, mae: 2.5719, rmse: 6.7494, mape: 0.8810, wape: 1.8973
+average, mae: 2.4556, rmse: 6.5220, mape: 0.7999, wape: 1.7653
+epoch 25, u_mean: -0.0047, u_std: 0.1174, u_spatial_var: 0.0048
+epoch 25, lr 0.001000, loss 3.4101, time 226.8 sec
+step 1, mae: 2.4170, rmse: 7.3540, mape: 0.5085, wape: 1.6933
+step 2, mae: 2.5057, rmse: 7.6003, mape: 0.5155, wape: 1.8024
+step 3, mae: 2.4668, rmse: 7.4001, mape: 0.5370, wape: 1.8198
+average, mae: 2.4628, rmse: 7.4518, mape: 0.5202, wape: 1.7704
+epoch 26, lr 0.001000, loss 3.4889, time 227.0 sec
+step 1, mae: 2.3440, rmse: 6.7324, mape: 0.6558, wape: 1.6422
+step 2, mae: 2.3966, rmse: 6.8919, mape: 0.6389, wape: 1.7239
+step 3, mae: 2.4726, rmse: 6.9646, mape: 0.7273, wape: 1.8240
+average, mae: 2.4035, rmse: 6.8619, mape: 0.6735, wape: 1.7278
+epoch 27, lr 0.001000, loss 4.1350, time 227.1 sec
+step 1, mae: 2.2419, rmse: 6.4409, mape: 0.4929, wape: 1.5707
+step 2, mae: 2.3508, rmse: 6.7353, mape: 0.5969, wape: 1.6909
+step 3, mae: 2.4280, rmse: 6.8452, mape: 0.6764, wape: 1.7911
+average, mae: 2.3389, rmse: 6.6730, mape: 0.5874, wape: 1.6814
+epoch 28, lr 0.000100, loss 3.3040, time 226.7 sec
+step 1, mae: 2.2257, rmse: 6.4455, mape: 0.5125, wape: 1.5593
+step 2, mae: 2.3618, rmse: 6.8562, mape: 0.5485, wape: 1.6988
+step 3, mae: 2.3763, rmse: 6.9002, mape: 0.5668, wape: 1.7530
+average, mae: 2.3201, rmse: 6.7337, mape: 0.5422, wape: 1.6679
+epoch 29, lr 0.000100, loss 3.2902, time 226.7 sec
+step 1, mae: 2.2118, rmse: 6.4451, mape: 0.4871, wape: 1.5495
+step 2, mae: 2.3429, rmse: 6.8321, mape: 0.5203, wape: 1.6852
+step 3, mae: 2.3670, rmse: 6.8776, mape: 0.5426, wape: 1.7462
+average, mae: 2.3061, rmse: 6.7179, mape: 0.5162, wape: 1.6578
+epoch 30, u_mean: -0.0047, u_std: 0.1387, u_spatial_var: 0.0107
+epoch 30, lr 0.000100, loss 3.2589, time 226.8 sec
+step 1, mae: 2.2092, rmse: 6.3999, mape: 0.5040, wape: 1.5477
+step 2, mae: 2.3249, rmse: 6.7564, mape: 0.5371, wape: 1.6723
+step 3, mae: 2.3603, rmse: 6.8365, mape: 0.5561, wape: 1.7412
+average, mae: 2.2970, rmse: 6.6638, mape: 0.5320, wape: 1.6513
+epoch 31, lr 0.000100, loss 3.2790, time 227.3 sec
+step 1, mae: 2.2147, rmse: 6.3843, mape: 0.5153, wape: 1.5516
+step 2, mae: 2.3391, rmse: 6.7597, mape: 0.5511, wape: 1.6825
+step 3, mae: 2.3675, rmse: 6.8312, mape: 0.5711, wape: 1.7465
+average, mae: 2.3060, rmse: 6.6580, mape: 0.5454, wape: 1.6577
+epoch 32, lr 0.000100, loss 3.2640, time 226.8 sec
+step 1, mae: 2.2103, rmse: 6.3690, mape: 0.5058, wape: 1.5485
+step 2, mae: 2.3258, rmse: 6.7304, mape: 0.5332, wape: 1.6729
+step 3, mae: 2.3631, rmse: 6.7984, mape: 0.5724, wape: 1.7433
+average, mae: 2.2986, rmse: 6.6321, mape: 0.5366, wape: 1.6524
+epoch 33, lr 0.000100, loss 3.2585, time 226.7 sec
+step 1, mae: 2.2157, rmse: 6.3689, mape: 0.5189, wape: 1.5523
+step 2, mae: 2.3241, rmse: 6.7259, mape: 0.5410, wape: 1.6717
+step 3, mae: 2.3647, rmse: 6.7870, mape: 0.5816, wape: 1.7445
+average, mae: 2.3004, rmse: 6.6268, mape: 0.5467, wape: 1.6537
+epoch 34, lr 0.000010, loss 3.2398, time 227.0 sec
+step 1, mae: 2.2101, rmse: 6.3710, mape: 0.4999, wape: 1.5484
+step 2, mae: 2.3217, rmse: 6.7284, mape: 0.5243, wape: 1.6700
+step 3, mae: 2.3592, rmse: 6.7920, mape: 0.5598, wape: 1.7404
+average, mae: 2.2959, rmse: 6.6300, mape: 0.5276, wape: 1.6504
+epoch 35, u_mean: -0.0067, u_std: 0.1177, u_spatial_var: 0.0030
+epoch 35, lr 0.000010, loss 3.2137, time 227.1 sec
+step 1, mae: 2.2104, rmse: 6.3711, mape: 0.4955, wape: 1.5485
+step 2, mae: 2.3242, rmse: 6.7330, mape: 0.5192, wape: 1.6718
+step 3, mae: 2.3605, rmse: 6.7957, mape: 0.5529, wape: 1.7413
+average, mae: 2.2972, rmse: 6.6327, mape: 0.5221, wape: 1.6514
+epoch 36, lr 0.000010, loss 3.2238, time 226.9 sec
+step 1, mae: 2.2109, rmse: 6.3694, mape: 0.5030, wape: 1.5489
+step 2, mae: 2.3234, rmse: 6.7332, mape: 0.5248, wape: 1.6712
+step 3, mae: 2.3599, rmse: 6.7949, mape: 0.5584, wape: 1.7409
+average, mae: 2.2970, rmse: 6.6320, mape: 0.5283, wape: 1.6512
+epoch 37, lr 0.000010, loss 3.2502, time 226.7 sec
+step 1, mae: 2.2128, rmse: 6.3604, mape: 0.5128, wape: 1.5503
+step 2, mae: 2.3222, rmse: 6.7197, mape: 0.5335, wape: 1.6704
+step 3, mae: 2.3605, rmse: 6.7864, mape: 0.5667, wape: 1.7414
+average, mae: 2.2974, rmse: 6.6217, mape: 0.5373, wape: 1.6516
+epoch 38, lr 0.000010, loss 3.2366, time 226.8 sec
+step 1, mae: 2.2110, rmse: 6.3607, mape: 0.5062, wape: 1.5490
+step 2, mae: 2.3215, rmse: 6.7200, mape: 0.5282, wape: 1.6699
+step 3, mae: 2.3601, rmse: 6.7887, mape: 0.5610, wape: 1.7410
+average, mae: 2.2964, rmse: 6.6226, mape: 0.5314, wape: 1.6509
+epoch 39, lr 0.000010, loss 3.2173, time 227.4 sec
+step 1, mae: 2.2101, rmse: 6.3635, mape: 0.4967, wape: 1.5484
+step 2, mae: 2.3244, rmse: 6.7271, mape: 0.5198, wape: 1.6719
+step 3, mae: 2.3615, rmse: 6.7930, mape: 0.5523, wape: 1.7421
+average, mae: 2.2976, rmse: 6.6274, mape: 0.5225, wape: 1.6517
+epoch 40, u_mean: -0.0019, u_std: 0.1503, u_spatial_var: 0.0144
+epoch 40, lr 0.000002, loss 3.2276, time 226.7 sec
+step 1, mae: 2.2100, rmse: 6.3628, mape: 0.4992, wape: 1.5483
+step 2, mae: 2.3237, rmse: 6.7266, mape: 0.5218, wape: 1.6714
+step 3, mae: 2.3608, rmse: 6.7921, mape: 0.5544, wape: 1.7416
+average, mae: 2.2971, rmse: 6.6267, mape: 0.5247, wape: 1.6513
+epoch 41, lr 0.000002, loss 3.2316, time 226.9 sec
+step 1, mae: 2.2103, rmse: 6.3614, mape: 0.5025, wape: 1.5485
+step 2, mae: 2.3234, rmse: 6.7255, mape: 0.5244, wape: 1.6712
+step 3, mae: 2.3606, rmse: 6.7909, mape: 0.5571, wape: 1.7414
+average, mae: 2.2970, rmse: 6.6255, mape: 0.5276, wape: 1.6512
+epoch 42, lr 0.000002, loss 3.2117, time 227.0 sec
+step 1, mae: 2.2101, rmse: 6.3633, mape: 0.5002, wape: 1.5484
+step 2, mae: 2.3244, rmse: 6.7295, mape: 0.5222, wape: 1.6719
+step 3, mae: 2.3609, rmse: 6.7931, mape: 0.5550, wape: 1.7417
+average, mae: 2.2974, rmse: 6.6281, mape: 0.5254, wape: 1.6515
+epoch 43, lr 0.000002, loss 3.2380, time 227.3 sec
+step 1, mae: 2.2104, rmse: 6.3624, mape: 0.5022, wape: 1.5486
+step 2, mae: 2.3241, rmse: 6.7287, mape: 0.5237, wape: 1.6717
+step 3, mae: 2.3607, rmse: 6.7926, mape: 0.5563, wape: 1.7415
+average, mae: 2.2973, rmse: 6.6275, mape: 0.5270, wape: 1.6515
+epoch 44, lr 0.000002, loss 3.2354, time 227.3 sec
+step 1, mae: 2.2108, rmse: 6.3607, mape: 0.5045, wape: 1.5488
+step 2, mae: 2.3237, rmse: 6.7264, mape: 0.5253, wape: 1.6714
+step 3, mae: 2.3606, rmse: 6.7910, mape: 0.5579, wape: 1.7414
+average, mae: 2.2973, rmse: 6.6256, mape: 0.5289, wape: 1.6515
+epoch 45, u_mean: -0.0055, u_std: 0.1485, u_spatial_var: 0.0138
+epoch 45, lr 0.000002, loss 3.2431, time 227.0 sec
+step 1, mae: 2.2108, rmse: 6.3604, mape: 0.5045, wape: 1.5488
+step 2, mae: 2.3237, rmse: 6.7261, mape: 0.5252, wape: 1.6714
+step 3, mae: 2.3606, rmse: 6.7909, mape: 0.5577, wape: 1.7414
+average, mae: 2.2972, rmse: 6.6254, mape: 0.5288, wape: 1.6514
+epoch 46, lr 0.000002, loss 3.2315, time 226.6 sec
+step 1, mae: 2.2103, rmse: 6.3620, mape: 0.5018, wape: 1.5485
+step 2, mae: 2.3243, rmse: 6.7287, mape: 0.5233, wape: 1.6719
+step 3, mae: 2.3609, rmse: 6.7928, mape: 0.5556, wape: 1.7416
+average, mae: 2.2974, rmse: 6.6274, mape: 0.5265, wape: 1.6515
+epoch 47, lr 0.000002, loss 3.2246, time 227.5 sec
+step 1, mae: 2.2107, rmse: 6.3609, mape: 0.5040, wape: 1.5488
+step 2, mae: 2.3241, rmse: 6.7277, mape: 0.5249, wape: 1.6717
+step 3, mae: 2.3607, rmse: 6.7913, mape: 0.5576, wape: 1.7415
+average, mae: 2.2974, rmse: 6.6262, mape: 0.5285, wape: 1.6515
+epoch 48, lr 0.000002, loss 3.2426, time 226.9 sec
+step 1, mae: 2.2100, rmse: 6.3617, mape: 0.5009, wape: 1.5483
+step 2, mae: 2.3244, rmse: 6.7289, mape: 0.5223, wape: 1.6719
+step 3, mae: 2.3608, rmse: 6.7927, mape: 0.5549, wape: 1.7416
+average, mae: 2.2973, rmse: 6.6273, mape: 0.5257, wape: 1.6515
+epoch 49, lr 0.000002, loss 3.2264, time 227.1 sec
+step 1, mae: 2.2106, rmse: 6.3608, mape: 0.5035, wape: 1.5487
+step 2, mae: 2.3242, rmse: 6.7280, mape: 0.5244, wape: 1.6718
+step 3, mae: 2.3607, rmse: 6.7915, mape: 0.5572, wape: 1.7415
+average, mae: 2.2974, rmse: 6.6263, mape: 0.5280, wape: 1.6515
+epoch 50, u_mean: -0.0049, u_std: 0.1268, u_spatial_var: 0.0060
+epoch 50, lr 0.000002, loss 3.2532, time 226.9 sec
+step 1, mae: 2.2102, rmse: 6.3616, mape: 0.5014, wape: 1.5485
+step 2, mae: 2.3245, rmse: 6.7291, mape: 0.5230, wape: 1.6720
+step 3, mae: 2.3609, rmse: 6.7926, mape: 0.5554, wape: 1.7416
+average, mae: 2.2974, rmse: 6.6273, mape: 0.5262, wape: 1.6516
+train end....
+step 1, mae: 2.1906, rmse: 6.1792, mape: 0.5782, wape: 1.5347
+step 2, mae: 2.2852, rmse: 6.3744, mape: 0.6147, wape: 1.6437
+step 3, mae: 2.3256, rmse: 6.5986, mape: 0.6115, wape: 1.7156
+average, mae: 2.2662, rmse: 6.3833, mape: 0.6012, wape: 1.6291
+
+=== 运行 3/5 ===
+model constructed begin....
+model constructed end....
+train begin....
+epoch 1, lr 0.001000, loss 5.2379, time 221.4 sec
+step 1, mae: 3.5283, rmse: 9.9407, mape: 0.9326, wape: 2.4719
+step 2, mae: 3.3376, rmse: 9.7437, mape: 0.8690, wape: 2.4007
+step 3, mae: 3.1368, rmse: 9.4367, mape: 0.7307, wape: 2.3140
+average, mae: 3.3371, rmse: 9.7128, mape: 0.8456, wape: 2.3989
+epoch 2, lr 0.001000, loss 4.2438, time 221.9 sec
+step 1, mae: 3.1804, rmse: 9.2889, mape: 0.5521, wape: 2.2281
+step 2, mae: 3.3257, rmse: 9.2575, mape: 0.6511, wape: 2.3922
+step 3, mae: 3.5067, rmse: 9.1441, mape: 0.8115, wape: 2.5869
+average, mae: 3.3353, rmse: 9.2314, mape: 0.6697, wape: 2.3976
+epoch 3, lr 0.001000, loss 3.9484, time 221.4 sec
+step 1, mae: 2.7290, rmse: 8.0872, mape: 0.6009, wape: 1.9119
+step 2, mae: 3.0476, rmse: 8.3696, mape: 0.9474, wape: 2.1921
+step 3, mae: 3.1317, rmse: 8.4511, mape: 1.0090, wape: 2.3102
+average, mae: 2.9664, rmse: 8.3014, mape: 0.8494, wape: 2.1325
+epoch 4, lr 0.001000, loss 3.8603, time 221.6 sec
+step 1, mae: 2.5587, rmse: 7.6913, mape: 0.5562, wape: 1.7926
+step 2, mae: 2.7614, rmse: 8.0634, mape: 0.6176, wape: 1.9863
+step 3, mae: 2.8008, rmse: 8.1765, mape: 0.6520, wape: 2.0662
+average, mae: 2.7052, rmse: 7.9762, mape: 0.6079, wape: 1.9447
+epoch 5, u_mean: 0.0314, u_std: 0.1376, u_spatial_var: 0.0075
+epoch 5, lr 0.001000, loss 3.7022, time 221.8 sec
+step 1, mae: 2.6654, rmse: 7.6397, mape: 0.5563, wape: 1.8673
+step 2, mae: 2.7387, rmse: 8.0211, mape: 0.5047, wape: 1.9699
+step 3, mae: 3.0458, rmse: 8.2752, mape: 0.6215, wape: 2.2469
+average, mae: 2.8139, rmse: 7.9783, mape: 0.5604, wape: 2.0229
+epoch 6, lr 0.001000, loss 3.6669, time 226.8 sec
+step 1, mae: 2.5266, rmse: 7.4561, mape: 0.4788, wape: 1.7701
+step 2, mae: 2.6638, rmse: 7.7686, mape: 0.5346, wape: 1.9160
+step 3, mae: 2.7171, rmse: 7.7901, mape: 0.6620, wape: 2.0044
+average, mae: 2.6344, rmse: 7.6706, mape: 0.5571, wape: 1.8938
+epoch 7, lr 0.001000, loss 3.7105, time 227.2 sec
+step 1, mae: 2.7758, rmse: 7.7778, mape: 0.5116, wape: 1.9447
+step 2, mae: 2.9107, rmse: 8.1524, mape: 0.5195, wape: 2.0936
+step 3, mae: 2.9531, rmse: 8.2673, mape: 0.5436, wape: 2.1785
+average, mae: 2.8785, rmse: 8.0649, mape: 0.5247, wape: 2.0693
+epoch 8, lr 0.001000, loss 3.6366, time 226.9 sec
+step 1, mae: 2.5748, rmse: 7.2154, mape: 0.5525, wape: 1.8039
+step 2, mae: 2.7760, rmse: 7.6283, mape: 0.6331, wape: 1.9968
+step 3, mae: 2.7599, rmse: 7.6917, mape: 0.6278, wape: 2.0360
+average, mae: 2.7022, rmse: 7.5113, mape: 0.6039, wape: 1.9425
+epoch 9, lr 0.001000, loss 3.5890, time 227.0 sec
+step 1, mae: 2.4435, rmse: 7.1214, mape: 0.6040, wape: 1.7119
+step 2, mae: 2.6654, rmse: 7.5885, mape: 0.6917, wape: 1.9172
+step 3, mae: 2.7889, rmse: 7.6332, mape: 0.8373, wape: 2.0574
+average, mae: 2.6301, rmse: 7.4475, mape: 0.7093, wape: 1.8907
+epoch 10, u_mean: 0.0283, u_std: 0.1334, u_spatial_var: 0.0077
+epoch 10, lr 0.001000, loss 3.8267, time 227.1 sec
+step 1, mae: 2.3762, rmse: 6.9759, mape: 0.5537, wape: 1.6648
+step 2, mae: 2.5867, rmse: 7.4540, mape: 0.6362, wape: 1.8606
+step 3, mae: 2.6936, rmse: 7.4745, mape: 0.7621, wape: 1.9871
+average, mae: 2.5499, rmse: 7.3014, mape: 0.6491, wape: 1.8330
+epoch 11, lr 0.001000, loss 3.6527, time 232.2 sec
+step 1, mae: 2.6403, rmse: 6.9984, mape: 0.9052, wape: 1.8497
+step 2, mae: 2.9504, rmse: 7.4556, mape: 1.0823, wape: 2.1222
+step 3, mae: 2.9181, rmse: 7.4645, mape: 1.0492, wape: 2.1527
+average, mae: 2.8342, rmse: 7.3059, mape: 1.0111, wape: 2.0374
+epoch 12, lr 0.001000, loss 3.6349, time 227.3 sec
+step 1, mae: 2.3678, rmse: 7.0071, mape: 0.5329, wape: 1.6589
+step 2, mae: 2.5862, rmse: 7.4103, mape: 0.6485, wape: 1.8603
+step 3, mae: 2.6112, rmse: 7.4192, mape: 0.6808, wape: 1.9263
+average, mae: 2.5200, rmse: 7.2783, mape: 0.6196, wape: 1.8115
+epoch 13, lr 0.001000, loss 3.5293, time 226.6 sec
+step 1, mae: 2.3785, rmse: 6.8682, mape: 0.5202, wape: 1.6664
+step 2, mae: 2.7716, rmse: 7.4266, mape: 0.6354, wape: 1.9936
+step 3, mae: 2.8215, rmse: 7.5407, mape: 0.6535, wape: 2.0814
+average, mae: 2.6539, rmse: 7.2795, mape: 0.6020, wape: 1.9078
+epoch 14, lr 0.001000, loss 3.6801, time 226.7 sec
+step 1, mae: 2.6725, rmse: 7.0950, mape: 0.6013, wape: 1.8723
+step 2, mae: 2.8482, rmse: 7.5172, mape: 0.6534, wape: 2.0487
+step 3, mae: 2.8295, rmse: 7.6280, mape: 0.6313, wape: 2.0873
+average, mae: 2.7822, rmse: 7.4130, mape: 0.6284, wape: 2.0000
+epoch 15, u_mean: 0.0298, u_std: 0.1381, u_spatial_var: 0.0086
+epoch 15, lr 0.001000, loss 3.5314, time 226.9 sec
+step 1, mae: 2.4577, rmse: 6.9744, mape: 0.4818, wape: 1.7218
+step 2, mae: 2.5542, rmse: 7.3427, mape: 0.5477, wape: 1.8372
+step 3, mae: 2.5987, rmse: 7.4272, mape: 0.5286, wape: 1.9170
+average, mae: 2.5358, rmse: 7.2475, mape: 0.5190, wape: 1.8229
+epoch 16, lr 0.001000, loss 3.5379, time 226.7 sec
+step 1, mae: 2.3926, rmse: 6.7677, mape: 0.6744, wape: 1.6762
+step 2, mae: 2.6394, rmse: 7.2484, mape: 0.7835, wape: 1.8985
+step 3, mae: 2.6186, rmse: 7.3674, mape: 0.6996, wape: 1.9317
+average, mae: 2.5485, rmse: 7.1282, mape: 0.7189, wape: 1.8320
+epoch 17, lr 0.001000, loss 3.5115, time 227.1 sec
+step 1, mae: 2.3689, rmse: 6.6844, mape: 0.5860, wape: 1.6596
+step 2, mae: 2.5460, rmse: 7.1394, mape: 0.6495, wape: 1.8313
+step 3, mae: 2.5699, rmse: 7.2261, mape: 0.6610, wape: 1.8958
+average, mae: 2.4935, rmse: 7.0167, mape: 0.6316, wape: 1.7925
+epoch 18, lr 0.001000, loss 3.5709, time 226.9 sec
+step 1, mae: 2.5516, rmse: 7.0251, mape: 0.5430, wape: 1.7876
+step 2, mae: 2.8838, rmse: 7.5921, mape: 0.6329, wape: 2.0743
+step 3, mae: 2.8878, rmse: 7.7197, mape: 0.6218, wape: 2.1303
+average, mae: 2.7719, rmse: 7.4467, mape: 0.5986, wape: 1.9926
+epoch 19, lr 0.001000, loss 3.5776, time 226.8 sec
+step 1, mae: 2.3958, rmse: 6.6554, mape: 0.6950, wape: 1.6785
+step 2, mae: 2.5367, rmse: 7.1411, mape: 0.6564, wape: 1.8246
+step 3, mae: 2.6426, rmse: 7.1911, mape: 0.8099, wape: 1.9495
+average, mae: 2.5233, rmse: 6.9961, mape: 0.7197, wape: 1.8139
+epoch 20, u_mean: 0.0327, u_std: 0.1651, u_spatial_var: 0.0141
+epoch 20, lr 0.001000, loss 3.5012, time 227.4 sec
+step 1, mae: 2.3330, rmse: 6.7505, mape: 0.5163, wape: 1.6345
+step 2, mae: 2.5400, rmse: 7.2082, mape: 0.5454, wape: 1.8270
+step 3, mae: 2.5260, rmse: 7.2181, mape: 0.6108, wape: 1.8634
+average, mae: 2.4649, rmse: 7.0588, mape: 0.5568, wape: 1.7719
+epoch 21, lr 0.001000, loss 3.5041, time 226.7 sec
+step 1, mae: 2.4284, rmse: 6.6795, mape: 0.7109, wape: 1.7013
+step 2, mae: 2.6061, rmse: 7.2332, mape: 0.7435, wape: 1.8745
+step 3, mae: 2.6634, rmse: 7.2468, mape: 0.8128, wape: 1.9648
+average, mae: 2.5642, rmse: 7.0539, mape: 0.7550, wape: 1.8434
+epoch 22, lr 0.001000, loss 3.4537, time 227.0 sec
+step 1, mae: 2.4331, rmse: 6.5185, mape: 0.7745, wape: 1.7046
+step 2, mae: 2.5749, rmse: 7.0916, mape: 0.7562, wape: 1.8521
+step 3, mae: 2.5972, rmse: 7.1918, mape: 0.7359, wape: 1.9160
+average, mae: 2.5338, rmse: 6.9354, mape: 0.7558, wape: 1.8215
+epoch 23, lr 0.001000, loss 3.5170, time 227.1 sec
+step 1, mae: 2.3153, rmse: 6.5755, mape: 0.5792, wape: 1.6221
+step 2, mae: 2.5170, rmse: 7.0912, mape: 0.6606, wape: 1.8104
+step 3, mae: 2.6234, rmse: 7.2490, mape: 0.7355, wape: 1.9353
+average, mae: 2.4830, rmse: 6.9729, mape: 0.6573, wape: 1.7849
+epoch 24, lr 0.001000, loss 7.5281, time 227.2 sec
+step 1, mae: 11.8234, rmse: 13.9603, mape: 7.1286, wape: 8.2833
+step 2, mae: 10.6152, rmse: 13.2377, mape: 6.2358, wape: 7.6354
+step 3, mae: 7.9690, rmse: 10.9500, mape: 4.5151, wape: 5.8787
+average, mae: 10.1633, rmse: 12.8014, mape: 5.9785, wape: 7.3061
+epoch 25, u_mean: 0.0063, u_std: 0.2904, u_spatial_var: 0.0006
+epoch 25, lr 0.001000, loss 4.8224, time 227.1 sec
+step 1, mae: 2.9066, rmse: 8.6787, mape: 0.6147, wape: 2.0363
+step 2, mae: 2.9146, rmse: 8.6978, mape: 0.6441, wape: 2.0964
+step 3, mae: 2.8754, rmse: 8.4338, mape: 0.7101, wape: 2.1212
+average, mae: 2.8991, rmse: 8.6059, mape: 0.6556, wape: 2.0841
+epoch 26, lr 0.001000, loss 3.7699, time 226.8 sec
+step 1, mae: 2.8082, rmse: 8.1387, mape: 0.7856, wape: 1.9674
+step 2, mae: 2.9140, rmse: 8.1421, mape: 0.8449, wape: 2.0960
+step 3, mae: 2.9576, rmse: 7.8412, mape: 0.9671, wape: 2.1819
+average, mae: 2.8922, rmse: 8.0439, mape: 0.8646, wape: 2.0791
+epoch 27, lr 0.000100, loss 3.7008, time 226.9 sec
+step 1, mae: 2.6625, rmse: 8.1131, mape: 0.5653, wape: 1.8653
+step 2, mae: 2.7773, rmse: 8.1394, mape: 0.6296, wape: 1.9977
+step 3, mae: 2.7192, rmse: 7.8520, mape: 0.6313, wape: 2.0060
+average, mae: 2.7192, rmse: 8.0377, mape: 0.6082, wape: 1.9548
+epoch 28, lr 0.000100, loss 3.6526, time 227.7 sec
+step 1, mae: 2.6239, rmse: 7.9915, mape: 0.5731, wape: 1.8383
+step 2, mae: 2.7577, rmse: 8.0747, mape: 0.6287, wape: 1.9836
+step 3, mae: 2.6984, rmse: 7.8080, mape: 0.6191, wape: 1.9906
+average, mae: 2.6927, rmse: 7.9601, mape: 0.6066, wape: 1.9357
+epoch 29, lr 0.000100, loss 3.6358, time 226.8 sec
+step 1, mae: 2.6301, rmse: 7.9171, mape: 0.6260, wape: 1.8426
+step 2, mae: 2.7649, rmse: 8.0215, mape: 0.6803, wape: 1.9888
+step 3, mae: 2.7140, rmse: 7.7609, mape: 0.6871, wape: 2.0021
+average, mae: 2.7024, rmse: 7.9016, mape: 0.6640, wape: 1.9427
+epoch 30, u_mean: -0.0350, u_std: 0.3752, u_spatial_var: 0.0040
+epoch 30, lr 0.000100, loss 3.6215, time 227.2 sec
+step 1, mae: 2.6013, rmse: 7.9013, mape: 0.5761, wape: 1.8224
+step 2, mae: 2.7389, rmse: 8.0271, mape: 0.6251, wape: 1.9701
+step 3, mae: 2.6783, rmse: 7.7769, mape: 0.6207, wape: 1.9758
+average, mae: 2.6722, rmse: 7.9032, mape: 0.6069, wape: 1.9210
+epoch 31, lr 0.000100, loss 3.6081, time 226.7 sec
+step 1, mae: 2.5871, rmse: 7.8247, mape: 0.5783, wape: 1.8125
+step 2, mae: 2.7341, rmse: 7.9899, mape: 0.6270, wape: 1.9666
+step 3, mae: 2.6705, rmse: 7.7516, mape: 0.6130, wape: 1.9700
+average, mae: 2.6633, rmse: 7.8564, mape: 0.6058, wape: 1.9145
+epoch 32, lr 0.000100, loss 3.5742, time 227.2 sec
+step 1, mae: 2.5900, rmse: 7.7424, mape: 0.6111, wape: 1.8145
+step 2, mae: 2.7350, rmse: 7.9396, mape: 0.6519, wape: 1.9672
+step 3, mae: 2.6760, rmse: 7.7144, mape: 0.6396, wape: 1.9741
+average, mae: 2.6663, rmse: 7.7995, mape: 0.6340, wape: 1.9167
+epoch 33, lr 0.000010, loss 3.6040, time 227.2 sec
+step 1, mae: 2.5791, rmse: 7.7411, mape: 0.5895, wape: 1.8069
+step 2, mae: 2.7291, rmse: 7.9403, mape: 0.6356, wape: 1.9630
+step 3, mae: 2.6702, rmse: 7.7170, mape: 0.6217, wape: 1.9698
+average, mae: 2.6588, rmse: 7.8001, mape: 0.6153, wape: 1.9113
+epoch 34, lr 0.000010, loss 3.5479, time 226.9 sec
+step 1, mae: 2.5742, rmse: 7.7471, mape: 0.5725, wape: 1.8035
+step 2, mae: 2.7262, rmse: 7.9486, mape: 0.6190, wape: 1.9609
+step 3, mae: 2.6690, rmse: 7.7256, mape: 0.6067, wape: 1.9690
+average, mae: 2.6557, rmse: 7.8078, mape: 0.5991, wape: 1.9091
+epoch 35, u_mean: 0.0003, u_std: 0.2886, u_spatial_var: 0.0042
+epoch 35, lr 0.000010, loss 3.5646, time 227.0 sec
+step 1, mae: 2.5745, rmse: 7.7410, mape: 0.5817, wape: 1.8037
+step 2, mae: 2.7270, rmse: 7.9419, mape: 0.6297, wape: 1.9615
+step 3, mae: 2.6679, rmse: 7.7189, mape: 0.6164, wape: 1.9681
+average, mae: 2.6557, rmse: 7.8013, mape: 0.6090, wape: 1.9091
+epoch 36, lr 0.000010, loss 3.6018, time 227.1 sec
+step 1, mae: 2.5722, rmse: 7.7376, mape: 0.5783, wape: 1.8021
+step 2, mae: 2.7264, rmse: 7.9437, mape: 0.6252, wape: 1.9611
+step 3, mae: 2.6665, rmse: 7.7205, mape: 0.6111, wape: 1.9671
+average, mae: 2.6543, rmse: 7.8013, mape: 0.6046, wape: 1.9081
+epoch 37, lr 0.000010, loss 3.5370, time 227.0 sec
+step 1, mae: 2.5710, rmse: 7.7297, mape: 0.5800, wape: 1.8012
+step 2, mae: 2.7259, rmse: 7.9377, mape: 0.6282, wape: 1.9607
+step 3, mae: 2.6656, rmse: 7.7157, mape: 0.6132, wape: 1.9664
+average, mae: 2.6534, rmse: 7.7950, mape: 0.6069, wape: 1.9075
+epoch 38, lr 0.000010, loss 3.5545, time 227.1 sec
+step 1, mae: 2.5686, rmse: 7.7303, mape: 0.5734, wape: 1.7996
+step 2, mae: 2.7244, rmse: 7.9401, mape: 0.6218, wape: 1.9596
+step 3, mae: 2.6650, rmse: 7.7183, mape: 0.6080, wape: 1.9659
+average, mae: 2.6519, rmse: 7.7969, mape: 0.6008, wape: 1.9064
+epoch 39, lr 0.000002, loss 3.5703, time 226.8 sec
+step 1, mae: 2.5691, rmse: 7.7281, mape: 0.5762, wape: 1.7999
+step 2, mae: 2.7247, rmse: 7.9382, mape: 0.6247, wape: 1.9599
+step 3, mae: 2.6650, rmse: 7.7164, mape: 0.6108, wape: 1.9660
+average, mae: 2.6522, rmse: 7.7949, mape: 0.6036, wape: 1.9066
+epoch 40, u_mean: 0.0311, u_std: 0.2223, u_spatial_var: 0.0019
+epoch 40, lr 0.000002, loss 3.5744, time 226.8 sec
+step 1, mae: 2.5690, rmse: 7.7289, mape: 0.5757, wape: 1.7998
+step 2, mae: 2.7247, rmse: 7.9391, mape: 0.6242, wape: 1.9598
+step 3, mae: 2.6649, rmse: 7.7171, mape: 0.6104, wape: 1.9659
+average, mae: 2.6521, rmse: 7.7956, mape: 0.6031, wape: 1.9065
+epoch 41, lr 0.000002, loss 3.5818, time 227.0 sec
+step 1, mae: 2.5691, rmse: 7.7279, mape: 0.5765, wape: 1.7999
+step 2, mae: 2.7248, rmse: 7.9382, mape: 0.6252, wape: 1.9599
+step 3, mae: 2.6650, rmse: 7.7163, mape: 0.6116, wape: 1.9660
+average, mae: 2.6522, rmse: 7.7948, mape: 0.6042, wape: 1.9066
+epoch 42, lr 0.000002, loss 3.5649, time 226.8 sec
+step 1, mae: 2.5687, rmse: 7.7282, mape: 0.5755, wape: 1.7996
+step 2, mae: 2.7245, rmse: 7.9388, mape: 0.6241, wape: 1.9597
+step 3, mae: 2.6648, rmse: 7.7168, mape: 0.6107, wape: 1.9658
+average, mae: 2.6519, rmse: 7.7952, mape: 0.6032, wape: 1.9064
+epoch 43, lr 0.000002, loss 3.5745, time 227.2 sec
+step 1, mae: 2.5693, rmse: 7.7253, mape: 0.5785, wape: 1.8000
+step 2, mae: 2.7249, rmse: 7.9366, mape: 0.6267, wape: 1.9600
+step 3, mae: 2.6651, rmse: 7.7148, mape: 0.6134, wape: 1.9660
+average, mae: 2.6523, rmse: 7.7929, mape: 0.6059, wape: 1.9067
+epoch 44, lr 0.000002, loss 3.5802, time 227.1 sec
+step 1, mae: 2.5690, rmse: 7.7244, mape: 0.5781, wape: 1.7998
+step 2, mae: 2.7248, rmse: 7.9362, mape: 0.6265, wape: 1.9599
+step 3, mae: 2.6652, rmse: 7.7140, mape: 0.6141, wape: 1.9661
+average, mae: 2.6522, rmse: 7.7921, mape: 0.6060, wape: 1.9066
+epoch 45, u_mean: -0.0051, u_std: 0.3300, u_spatial_var: 0.0035
+epoch 45, lr 0.000002, loss 3.5633, time 226.8 sec
+step 1, mae: 2.5684, rmse: 7.7254, mape: 0.5760, wape: 1.7994
+step 2, mae: 2.7244, rmse: 7.9371, mape: 0.6247, wape: 1.9596
+step 3, mae: 2.6650, rmse: 7.7149, mape: 0.6124, wape: 1.9659
+average, mae: 2.6518, rmse: 7.7931, mape: 0.6041, wape: 1.9063
+epoch 46, lr 0.000002, loss 3.5784, time 227.1 sec
+step 1, mae: 2.5681, rmse: 7.7246, mape: 0.5754, wape: 1.7992
+step 2, mae: 2.7242, rmse: 7.9369, mape: 0.6241, wape: 1.9595
+step 3, mae: 2.6649, rmse: 7.7148, mape: 0.6120, wape: 1.9659
+average, mae: 2.6516, rmse: 7.7927, mape: 0.6036, wape: 1.9062
+epoch 47, lr 0.000002, loss 3.5757, time 227.1 sec
+step 1, mae: 2.5681, rmse: 7.7237, mape: 0.5761, wape: 1.7992
+step 2, mae: 2.7244, rmse: 7.9357, mape: 0.6255, wape: 1.9596
+step 3, mae: 2.6650, rmse: 7.7140, mape: 0.6128, wape: 1.9660
+average, mae: 2.6517, rmse: 7.7918, mape: 0.6045, wape: 1.9063
+epoch 48, lr 0.000002, loss 3.5568, time 227.2 sec
+step 1, mae: 2.5677, rmse: 7.7246, mape: 0.5742, wape: 1.7989
+step 2, mae: 2.7241, rmse: 7.9369, mape: 0.6236, wape: 1.9594
+step 3, mae: 2.6649, rmse: 7.7149, mape: 0.6116, wape: 1.9659
+average, mae: 2.6515, rmse: 7.7928, mape: 0.6029, wape: 1.9061
+epoch 49, lr 0.000002, loss 3.5865, time 226.9 sec
+step 1, mae: 2.5680, rmse: 7.7220, mape: 0.5768, wape: 1.7991
+step 2, mae: 2.7244, rmse: 7.9347, mape: 0.6263, wape: 1.9596
+step 3, mae: 2.6653, rmse: 7.7127, mape: 0.6146, wape: 1.9662
+average, mae: 2.6518, rmse: 7.7904, mape: 0.6056, wape: 1.9063
+epoch 50, u_mean: 0.0007, u_std: 0.3220, u_spatial_var: 0.0043
+epoch 50, lr 0.000002, loss 3.5597, time 226.9 sec
+step 1, mae: 2.5677, rmse: 7.7220, mape: 0.5757, wape: 1.7989
+step 2, mae: 2.7242, rmse: 7.9351, mape: 0.6252, wape: 1.9595
+step 3, mae: 2.6652, rmse: 7.7133, mape: 0.6135, wape: 1.9661
+average, mae: 2.6516, rmse: 7.7907, mape: 0.6045, wape: 1.9062
+train end....
+step 1, mae: 2.3330, rmse: 6.7505, mape: 0.5163, wape: 1.6345
+step 2, mae: 2.5400, rmse: 7.2082, mape: 0.5454, wape: 1.8270
+step 3, mae: 2.5260, rmse: 7.2181, mape: 0.6108, wape: 1.8634
+average, mae: 2.4649, rmse: 7.0588, mape: 0.5568, wape: 1.7719
+
+=== 运行 4/5 ===
+model constructed begin....
+model constructed end....
+train begin....
+epoch 1, lr 0.001000, loss 4.4769, time 221.7 sec
+step 1, mae: 2.8309, rmse: 8.7320, mape: 0.4322, wape: 1.9833
+step 2, mae: 2.8356, rmse: 8.5713, mape: 0.5786, wape: 2.0396
+step 3, mae: 2.9031, rmse: 8.7348, mape: 0.5952, wape: 2.1416
+average, mae: 2.8560, rmse: 8.6798, mape: 0.5341, wape: 2.0531
+epoch 2, lr 0.001000, loss 3.7742, time 221.7 sec
+step 1, mae: 2.6118, rmse: 7.9392, mape: 0.5423, wape: 1.8298
+step 2, mae: 2.7968, rmse: 7.8919, mape: 0.6048, wape: 2.0117
+step 3, mae: 3.0456, rmse: 8.2416, mape: 0.6918, wape: 2.2467
+average, mae: 2.8150, rmse: 8.0236, mape: 0.6119, wape: 2.0236
+epoch 3, lr 0.001000, loss 3.9754, time 221.4 sec
+step 1, mae: 3.1486, rmse: 8.0915, mape: 1.1652, wape: 2.2059
+step 2, mae: 2.9951, rmse: 8.0875, mape: 0.9797, wape: 2.1544
+step 3, mae: 3.0736, rmse: 8.5783, mape: 0.9385, wape: 2.2674
+average, mae: 3.0731, rmse: 8.2522, mape: 1.0295, wape: 2.2091
+epoch 4, lr 0.001000, loss 3.9167, time 221.9 sec
+step 1, mae: 2.4925, rmse: 7.6141, mape: 0.5098, wape: 1.7462
+step 2, mae: 2.5079, rmse: 7.5705, mape: 0.5452, wape: 1.8039
+step 3, mae: 2.6553, rmse: 7.8600, mape: 0.6391, wape: 1.9588
+average, mae: 2.5508, rmse: 7.6809, mape: 0.5638, wape: 1.8337
+epoch 5, u_mean: 0.0206, u_std: 0.1155, u_spatial_var: 0.0097
+epoch 5, lr 0.001000, loss 3.6136, time 221.9 sec
+step 1, mae: 2.5666, rmse: 7.4686, mape: 0.6824, wape: 1.7981
+step 2, mae: 2.7405, rmse: 7.4432, mape: 0.8954, wape: 1.9712
+step 3, mae: 2.9187, rmse: 7.6808, mape: 1.0210, wape: 2.1531
+average, mae: 2.7394, rmse: 7.5301, mape: 0.8638, wape: 1.9693
+epoch 6, lr 0.001000, loss 3.5505, time 227.0 sec
+step 1, mae: 2.4236, rmse: 7.2728, mape: 0.4510, wape: 1.6980
+step 2, mae: 2.4969, rmse: 7.3701, mape: 0.4943, wape: 1.7960
+step 3, mae: 2.6728, rmse: 7.5614, mape: 0.5275, wape: 1.9717
+average, mae: 2.5293, rmse: 7.4004, mape: 0.4904, wape: 1.8183
+epoch 7, lr 0.001000, loss 3.4751, time 226.9 sec
+step 1, mae: 2.3562, rmse: 6.8421, mape: 0.6098, wape: 1.6507
+step 2, mae: 2.4175, rmse: 7.0774, mape: 0.5889, wape: 1.7389
+step 3, mae: 2.5816, rmse: 7.3333, mape: 0.5551, wape: 1.9045
+average, mae: 2.4502, rmse: 7.0835, mape: 0.5850, wape: 1.7614
+epoch 8, lr 0.001000, loss 3.4991, time 226.9 sec
+step 1, mae: 2.3059, rmse: 6.7774, mape: 0.4693, wape: 1.6155
+step 2, mae: 2.3948, rmse: 6.9441, mape: 0.5195, wape: 1.7226
+step 3, mae: 2.4732, rmse: 7.1199, mape: 0.5082, wape: 1.8244
+average, mae: 2.3901, rmse: 6.9461, mape: 0.4987, wape: 1.7182
+epoch 9, lr 0.001000, loss 3.4903, time 227.6 sec
+step 1, mae: 2.4341, rmse: 7.0698, mape: 0.4534, wape: 1.7053
+step 2, mae: 2.5172, rmse: 7.0667, mape: 0.7015, wape: 1.8106
+step 3, mae: 2.5373, rmse: 7.2022, mape: 0.6859, wape: 1.8718
+average, mae: 2.4955, rmse: 7.1123, mape: 0.6118, wape: 1.7939
+epoch 10, u_mean: 0.0154, u_std: 0.0728, u_spatial_var: 0.0019
+epoch 10, lr 0.001000, loss 3.5752, time 226.8 sec
+step 1, mae: 3.0348, rmse: 6.6978, mape: 1.3626, wape: 2.1261
+step 2, mae: 2.7750, rmse: 6.7679, mape: 1.1040, wape: 1.9960
+step 3, mae: 2.8690, rmse: 6.9579, mape: 1.1485, wape: 2.1165
+average, mae: 2.8942, rmse: 6.8069, mape: 1.2067, wape: 2.0806
+epoch 11, lr 0.001000, loss 3.7426, time 227.1 sec
+step 1, mae: 2.2680, rmse: 6.5253, mape: 0.5883, wape: 1.5889
+step 2, mae: 2.3627, rmse: 6.6959, mape: 0.6485, wape: 1.6995
+step 3, mae: 2.4142, rmse: 6.8952, mape: 0.6206, wape: 1.7809
+average, mae: 2.3472, rmse: 6.7045, mape: 0.6189, wape: 1.6874
+epoch 12, lr 0.001000, loss 3.4460, time 226.7 sec
+step 1, mae: 2.2763, rmse: 6.5369, mape: 0.5141, wape: 1.5947
+step 2, mae: 2.3626, rmse: 6.7825, mape: 0.5220, wape: 1.6994
+step 3, mae: 2.4338, rmse: 6.9987, mape: 0.5195, wape: 1.7954
+average, mae: 2.3564, rmse: 6.7720, mape: 0.5185, wape: 1.6940
+epoch 13, lr 0.001000, loss 5.0990, time 227.2 sec
+step 1, mae: 3.4041, rmse: 6.9806, mape: 1.6315, wape: 2.3849
+step 2, mae: 3.4294, rmse: 7.1617, mape: 1.6076, wape: 2.4667
+step 3, mae: 3.5961, rmse: 7.3893, mape: 1.7091, wape: 2.6528
+average, mae: 3.4752, rmse: 7.1762, mape: 1.6489, wape: 2.4982
+epoch 14, lr 0.001000, loss 4.0663, time 227.2 sec
+step 1, mae: 2.6712, rmse: 6.9362, mape: 0.6051, wape: 1.8714
+step 2, mae: 2.7496, rmse: 7.1654, mape: 0.5939, wape: 1.9777
+step 3, mae: 2.7289, rmse: 7.3419, mape: 0.5588, wape: 2.0131
+average, mae: 2.7161, rmse: 7.1468, mape: 0.5863, wape: 1.9525
+epoch 15, u_mean: 0.0146, u_std: 0.1039, u_spatial_var: 0.0072
+epoch 15, lr 0.001000, loss 3.6048, time 226.8 sec
+step 1, mae: 2.3349, rmse: 6.8301, mape: 0.5494, wape: 1.6358
+step 2, mae: 2.4518, rmse: 7.0373, mape: 0.5777, wape: 1.7635
+step 3, mae: 2.5453, rmse: 7.2547, mape: 0.6165, wape: 1.8776
+average, mae: 2.4424, rmse: 7.0398, mape: 0.5807, wape: 1.7558
+epoch 16, lr 0.001000, loss 3.4691, time 226.6 sec
+step 1, mae: 2.3530, rmse: 6.8605, mape: 0.4369, wape: 1.6484
+step 2, mae: 2.5105, rmse: 7.1351, mape: 0.4657, wape: 1.8057
+step 3, mae: 2.5479, rmse: 7.2811, mape: 0.4814, wape: 1.8796
+average, mae: 2.4690, rmse: 7.0913, mape: 0.4610, wape: 1.7749
+epoch 17, lr 0.001000, loss 3.4093, time 227.1 sec
+step 1, mae: 2.8755, rmse: 6.9103, mape: 0.7258, wape: 2.0146
+step 2, mae: 2.8692, rmse: 7.1285, mape: 0.6717, wape: 2.0638
+step 3, mae: 2.8576, rmse: 7.3233, mape: 0.6325, wape: 2.1081
+average, mae: 2.8676, rmse: 7.1197, mape: 0.6773, wape: 2.0614
+epoch 18, lr 0.000100, loss 3.4758, time 226.6 sec
+step 1, mae: 2.2948, rmse: 6.5834, mape: 0.5354, wape: 1.6077
+step 2, mae: 2.4176, rmse: 6.8234, mape: 0.5993, wape: 1.7389
+step 3, mae: 2.4899, rmse: 7.0322, mape: 0.6230, wape: 1.8368
+average, mae: 2.3993, rmse: 6.8122, mape: 0.5853, wape: 1.7248
+epoch 19, lr 0.000100, loss 3.3388, time 227.0 sec
+step 1, mae: 2.2607, rmse: 6.5339, mape: 0.4927, wape: 1.5838
+step 2, mae: 2.3780, rmse: 6.8074, mape: 0.5195, wape: 1.7105
+step 3, mae: 2.4488, rmse: 7.0187, mape: 0.5262, wape: 1.8065
+average, mae: 2.3611, rmse: 6.7861, mape: 0.5125, wape: 1.6973
+epoch 20, u_mean: 0.0160, u_std: 0.1229, u_spatial_var: 0.0115
+epoch 20, lr 0.000100, loss 3.3177, time 226.8 sec
+step 1, mae: 2.2545, rmse: 6.4901, mape: 0.5296, wape: 1.5795
+step 2, mae: 2.3757, rmse: 6.7564, mape: 0.5755, wape: 1.7088
+step 3, mae: 2.4388, rmse: 6.9868, mape: 0.5508, wape: 1.7991
+average, mae: 2.3550, rmse: 6.7439, mape: 0.5518, wape: 1.6929
+epoch 21, lr 0.000100, loss 3.3165, time 227.0 sec
+step 1, mae: 2.2643, rmse: 6.4979, mape: 0.5400, wape: 1.5864
+step 2, mae: 2.3836, rmse: 6.7747, mape: 0.5684, wape: 1.7145
+step 3, mae: 2.4466, rmse: 6.9884, mape: 0.5722, wape: 1.8049
+average, mae: 2.3635, rmse: 6.7531, mape: 0.5600, wape: 1.6991
+epoch 22, lr 0.000100, loss 3.2821, time 227.2 sec
+step 1, mae: 2.2516, rmse: 6.4679, mape: 0.5039, wape: 1.5774
+step 2, mae: 2.3608, rmse: 6.7464, mape: 0.5325, wape: 1.6981
+step 3, mae: 2.4319, rmse: 6.9594, mape: 0.5422, wape: 1.7940
+average, mae: 2.3468, rmse: 6.7240, mape: 0.5259, wape: 1.6870
+epoch 23, lr 0.000100, loss 3.3227, time 226.8 sec
+step 1, mae: 2.2723, rmse: 6.4846, mape: 0.4967, wape: 1.5919
+step 2, mae: 2.3668, rmse: 6.7546, mape: 0.5166, wape: 1.7024
+step 3, mae: 2.4426, rmse: 6.9761, mape: 0.5294, wape: 1.8019
+average, mae: 2.3593, rmse: 6.7379, mape: 0.5140, wape: 1.6961
+epoch 24, lr 0.000010, loss 3.2697, time 227.5 sec
+step 1, mae: 2.2486, rmse: 6.4679, mape: 0.5034, wape: 1.5754
+step 2, mae: 2.3608, rmse: 6.7383, mape: 0.5399, wape: 1.6981
+step 3, mae: 2.4316, rmse: 6.9596, mape: 0.5478, wape: 1.7938
+average, mae: 2.3457, rmse: 6.7213, mape: 0.5300, wape: 1.6862
+epoch 25, u_mean: 0.0152, u_std: 0.1113, u_spatial_var: 0.0088
+epoch 25, lr 0.000010, loss 3.2906, time 226.9 sec
+step 1, mae: 2.2518, rmse: 6.4745, mape: 0.5005, wape: 1.5776
+step 2, mae: 2.3630, rmse: 6.7471, mape: 0.5328, wape: 1.6997
+step 3, mae: 2.4343, rmse: 6.9689, mape: 0.5416, wape: 1.7958
+average, mae: 2.3484, rmse: 6.7296, mape: 0.5247, wape: 1.6882
+epoch 26, lr 0.000010, loss 3.3000, time 226.8 sec
+step 1, mae: 2.2492, rmse: 6.4695, mape: 0.5049, wape: 1.5758
+step 2, mae: 2.3631, rmse: 6.7433, mape: 0.5374, wape: 1.6998
+step 3, mae: 2.4327, rmse: 6.9635, mape: 0.5461, wape: 1.7946
+average, mae: 2.3470, rmse: 6.7249, mape: 0.5292, wape: 1.6872
+epoch 27, lr 0.000010, loss 3.2688, time 227.2 sec
+step 1, mae: 2.2467, rmse: 6.4641, mape: 0.5095, wape: 1.5740
+step 2, mae: 2.3627, rmse: 6.7371, mape: 0.5451, wape: 1.6995
+step 3, mae: 2.4312, rmse: 6.9579, mape: 0.5516, wape: 1.7935
+average, mae: 2.3455, rmse: 6.7191, mape: 0.5351, wape: 1.6861
+epoch 28, lr 0.000010, loss 3.2758, time 226.8 sec
+step 1, mae: 2.2465, rmse: 6.4611, mape: 0.5074, wape: 1.5739
+step 2, mae: 2.3601, rmse: 6.7334, mape: 0.5411, wape: 1.6976
+step 3, mae: 2.4301, rmse: 6.9559, mape: 0.5472, wape: 1.7927
+average, mae: 2.3443, rmse: 6.7163, mape: 0.5316, wape: 1.6852
+epoch 29, lr 0.000010, loss 3.3013, time 227.2 sec
+step 1, mae: 2.2460, rmse: 6.4551, mape: 0.5072, wape: 1.5735
+step 2, mae: 2.3569, rmse: 6.7261, mape: 0.5394, wape: 1.6953
+step 3, mae: 2.4278, rmse: 6.9483, mape: 0.5462, wape: 1.7910
+average, mae: 2.3422, rmse: 6.7093, mape: 0.5307, wape: 1.6838
+epoch 30, u_mean: 0.0140, u_std: 0.0992, u_spatial_var: 0.0063
+epoch 30, lr 0.000010, loss 3.3165, time 226.8 sec
+step 1, mae: 2.2480, rmse: 6.4638, mape: 0.5034, wape: 1.5749
+step 2, mae: 2.3590, rmse: 6.7352, mape: 0.5345, wape: 1.6968
+step 3, mae: 2.4301, rmse: 6.9582, mape: 0.5416, wape: 1.7927
+average, mae: 2.3444, rmse: 6.7185, mape: 0.5262, wape: 1.6853
+epoch 31, lr 0.000010, loss 3.2970, time 226.8 sec
+step 1, mae: 2.2456, rmse: 6.4567, mape: 0.5061, wape: 1.5733
+step 2, mae: 2.3572, rmse: 6.7290, mape: 0.5360, wape: 1.6955
+step 3, mae: 2.4281, rmse: 6.9521, mape: 0.5428, wape: 1.7912
+average, mae: 2.3423, rmse: 6.7121, mape: 0.5280, wape: 1.6838
+epoch 32, lr 0.000010, loss 3.2976, time 226.9 sec
+step 1, mae: 2.2443, rmse: 6.4530, mape: 0.5127, wape: 1.5723
+step 2, mae: 2.3586, rmse: 6.7251, mape: 0.5450, wape: 1.6965
+step 3, mae: 2.4273, rmse: 6.9476, mape: 0.5502, wape: 1.7906
+average, mae: 2.3421, rmse: 6.7080, mape: 0.5357, wape: 1.6837
+epoch 33, lr 0.000010, loss 3.2910, time 226.7 sec
+step 1, mae: 2.2474, rmse: 6.4576, mape: 0.5044, wape: 1.5745
+step 2, mae: 2.3576, rmse: 6.7286, mape: 0.5336, wape: 1.6958
+step 3, mae: 2.4287, rmse: 6.9513, mape: 0.5412, wape: 1.7917
+average, mae: 2.3432, rmse: 6.7119, mape: 0.5261, wape: 1.6845
+epoch 34, lr 0.000010, loss 3.2970, time 226.5 sec
+step 1, mae: 2.2447, rmse: 6.4492, mape: 0.5104, wape: 1.5726
+step 2, mae: 2.3559, rmse: 6.7167, mape: 0.5441, wape: 1.6946
+step 3, mae: 2.4251, rmse: 6.9387, mape: 0.5499, wape: 1.7890
+average, mae: 2.3406, rmse: 6.7010, mape: 0.5345, wape: 1.6826
+epoch 35, u_mean: 0.0124, u_std: 0.0995, u_spatial_var: 0.0065
+epoch 35, lr 0.000010, loss 3.2955, time 227.0 sec
+step 1, mae: 2.2454, rmse: 6.4511, mape: 0.5070, wape: 1.5731
+step 2, mae: 2.3552, rmse: 6.7198, mape: 0.5375, wape: 1.6941
+step 3, mae: 2.4262, rmse: 6.9438, mape: 0.5438, wape: 1.7898
+average, mae: 2.3410, rmse: 6.7044, mape: 0.5292, wape: 1.6829
+epoch 36, lr 0.000010, loss 3.2805, time 227.0 sec
+step 1, mae: 2.2437, rmse: 6.4475, mape: 0.5089, wape: 1.5719
+step 2, mae: 2.3547, rmse: 6.7177, mape: 0.5386, wape: 1.6937
+step 3, mae: 2.4251, rmse: 6.9410, mape: 0.5458, wape: 1.7890
+average, mae: 2.3398, rmse: 6.7015, mape: 0.5308, wape: 1.6821
+epoch 37, lr 0.000010, loss 3.2829, time 227.1 sec
+step 1, mae: 2.2424, rmse: 6.4420, mape: 0.5099, wape: 1.5710
+step 2, mae: 2.3533, rmse: 6.7139, mape: 0.5376, wape: 1.6927
+step 3, mae: 2.4237, rmse: 6.9360, mape: 0.5459, wape: 1.7879
+average, mae: 2.3385, rmse: 6.6968, mape: 0.5309, wape: 1.6811
+epoch 38, lr 0.000010, loss 3.2759, time 226.7 sec
+step 1, mae: 2.2417, rmse: 6.4403, mape: 0.5133, wape: 1.5705
+step 2, mae: 2.3542, rmse: 6.7134, mape: 0.5412, wape: 1.6934
+step 3, mae: 2.4238, rmse: 6.9347, mape: 0.5497, wape: 1.7880
+average, mae: 2.3386, rmse: 6.6956, mape: 0.5345, wape: 1.6812
+epoch 39, lr 0.000010, loss 3.2887, time 226.8 sec
+step 1, mae: 2.2418, rmse: 6.4365, mape: 0.5121, wape: 1.5705
+step 2, mae: 2.3522, rmse: 6.7080, mape: 0.5397, wape: 1.6919
+step 3, mae: 2.4227, rmse: 6.9306, mape: 0.5480, wape: 1.7872
+average, mae: 2.3376, rmse: 6.6912, mape: 0.5330, wape: 1.6804
+epoch 40, u_mean: 0.0174, u_std: 0.1162, u_spatial_var: 0.0097
+epoch 40, lr 0.000010, loss 3.2725, time 227.5 sec
+step 1, mae: 2.2435, rmse: 6.4377, mape: 0.5078, wape: 1.5718
+step 2, mae: 2.3517, rmse: 6.7078, mape: 0.5349, wape: 1.6915
+step 3, mae: 2.4227, rmse: 6.9296, mape: 0.5445, wape: 1.7872
+average, mae: 2.3380, rmse: 6.6912, mape: 0.5288, wape: 1.6807
+epoch 41, lr 0.000010, loss 3.2927, time 226.8 sec
+step 1, mae: 2.2440, rmse: 6.4419, mape: 0.5054, wape: 1.5721
+step 2, mae: 2.3528, rmse: 6.7125, mape: 0.5329, wape: 1.6924
+step 3, mae: 2.4242, rmse: 6.9354, mape: 0.5421, wape: 1.7883
+average, mae: 2.3390, rmse: 6.6961, mape: 0.5266, wape: 1.6815
+epoch 42, lr 0.000010, loss 3.2966, time 227.1 sec
+step 1, mae: 2.2428, rmse: 6.4406, mape: 0.5071, wape: 1.5713
+step 2, mae: 2.3533, rmse: 6.7128, mape: 0.5341, wape: 1.6927
+step 3, mae: 2.4242, rmse: 6.9360, mape: 0.5427, wape: 1.7883
+average, mae: 2.3388, rmse: 6.6959, mape: 0.5277, wape: 1.6813
+epoch 43, lr 0.000010, loss 3.2915, time 226.5 sec
+step 1, mae: 2.2433, rmse: 6.4390, mape: 0.5057, wape: 1.5716
+step 2, mae: 2.3530, rmse: 6.7118, mape: 0.5309, wape: 1.6925
+step 3, mae: 2.4247, rmse: 6.9348, mape: 0.5407, wape: 1.7887
+average, mae: 2.3390, rmse: 6.6947, mape: 0.5255, wape: 1.6815
+epoch 44, lr 0.000010, loss 3.2678, time 227.0 sec
+step 1, mae: 2.2432, rmse: 6.4402, mape: 0.5050, wape: 1.5716
+step 2, mae: 2.3535, rmse: 6.7137, mape: 0.5308, wape: 1.6929
+step 3, mae: 2.4254, rmse: 6.9384, mape: 0.5392, wape: 1.7892
+average, mae: 2.3394, rmse: 6.6969, mape: 0.5247, wape: 1.6817
+epoch 45, u_mean: 0.0145, u_std: 0.1103, u_spatial_var: 0.0088
+epoch 45, lr 0.000010, loss 3.3018, time 227.2 sec
+step 1, mae: 2.2424, rmse: 6.4387, mape: 0.5106, wape: 1.5710
+step 2, mae: 2.3545, rmse: 6.7110, mape: 0.5388, wape: 1.6935
+step 3, mae: 2.4250, rmse: 6.9369, mape: 0.5450, wape: 1.7890
+average, mae: 2.3393, rmse: 6.6950, mape: 0.5312, wape: 1.6817
+epoch 46, lr 0.000002, loss 3.2824, time 226.5 sec
+step 1, mae: 2.2431, rmse: 6.4407, mape: 0.5070, wape: 1.5715
+step 2, mae: 2.3544, rmse: 6.7137, mape: 0.5336, wape: 1.6935
+step 3, mae: 2.4259, rmse: 6.9396, mape: 0.5410, wape: 1.7896
+average, mae: 2.3398, rmse: 6.6975, mape: 0.5270, wape: 1.6820
+epoch 47, lr 0.000002, loss 3.2965, time 226.6 sec
+step 1, mae: 2.2430, rmse: 6.4399, mape: 0.5077, wape: 1.5714
+step 2, mae: 2.3544, rmse: 6.7129, mape: 0.5346, wape: 1.6935
+step 3, mae: 2.4256, rmse: 6.9385, mape: 0.5420, wape: 1.7894
+average, mae: 2.3397, rmse: 6.6966, mape: 0.5279, wape: 1.6819
+epoch 48, lr 0.000002, loss 3.2848, time 227.2 sec
+step 1, mae: 2.2425, rmse: 6.4380, mape: 0.5088, wape: 1.5710
+step 2, mae: 2.3539, rmse: 6.7107, mape: 0.5360, wape: 1.6931
+step 3, mae: 2.4248, rmse: 6.9361, mape: 0.5433, wape: 1.7888
+average, mae: 2.3391, rmse: 6.6944, mape: 0.5291, wape: 1.6815
+epoch 49, lr 0.000002, loss 3.3052, time 226.8 sec
+step 1, mae: 2.2426, rmse: 6.4380, mape: 0.5081, wape: 1.5711
+step 2, mae: 2.3537, rmse: 6.7107, mape: 0.5350, wape: 1.6930
+step 3, mae: 2.4251, rmse: 6.9364, mape: 0.5425, wape: 1.7890
+average, mae: 2.3391, rmse: 6.6945, mape: 0.5283, wape: 1.6815
+epoch 50, u_mean: 0.0174, u_std: 0.1201, u_spatial_var: 0.0109
+epoch 50, lr 0.000002, loss 3.2816, time 227.1 sec
+step 1, mae: 2.2424, rmse: 6.4375, mape: 0.5087, wape: 1.5710
+step 2, mae: 2.3537, rmse: 6.7099, mape: 0.5362, wape: 1.6930
+step 3, mae: 2.4248, rmse: 6.9356, mape: 0.5434, wape: 1.7888
+average, mae: 2.3390, rmse: 6.6938, mape: 0.5292, wape: 1.6814
+train end....
+step 1, mae: 2.2418, rmse: 6.4365, mape: 0.5121, wape: 1.5705
+step 2, mae: 2.3522, rmse: 6.7080, mape: 0.5397, wape: 1.6919
+step 3, mae: 2.4227, rmse: 6.9306, mape: 0.5480, wape: 1.7872
+average, mae: 2.3376, rmse: 6.6912, mape: 0.5330, wape: 1.6804
+
+=== 运行 5/5 ===
+model constructed begin....
+model constructed end....
+train begin....
+epoch 1, lr 0.001000, loss 5.3002, time 221.0 sec
+step 1, mae: 3.7051, rmse: 10.7608, mape: 0.4564, wape: 2.5957
+step 2, mae: 3.1488, rmse: 9.4756, mape: 0.4788, wape: 2.2649
+step 3, mae: 3.3552, rmse: 9.6567, mape: 0.4929, wape: 2.4752
+average, mae: 3.4058, rmse: 9.9891, mape: 0.4758, wape: 2.4483
+epoch 2, lr 0.001000, loss 4.3715, time 221.8 sec
+step 1, mae: 3.3129, rmse: 9.6286, mape: 0.8134, wape: 2.3210
+step 2, mae: 2.9200, rmse: 8.8723, mape: 0.5154, wape: 2.1003
+step 3, mae: 2.8836, rmse: 8.4937, mape: 0.6257, wape: 2.1272
+average, mae: 3.0420, rmse: 9.0190, mape: 0.6530, wape: 2.1868
+epoch 3, lr 0.001000, loss 3.9420, time 221.8 sec
+step 1, mae: 2.8374, rmse: 8.1945, mape: 0.7161, wape: 1.9878
+step 2, mae: 2.7336, rmse: 8.0974, mape: 0.5909, wape: 1.9663
+step 3, mae: 2.7106, rmse: 7.9620, mape: 0.5793, wape: 1.9996
+average, mae: 2.7615, rmse: 8.0869, mape: 0.6298, wape: 1.9852
+epoch 4, lr 0.001000, loss 3.8514, time 221.5 sec
+step 1, mae: 2.7128, rmse: 7.5537, mape: 0.8499, wape: 1.9006
+step 2, mae: 2.8274, rmse: 7.7246, mape: 0.9041, wape: 2.0337
+step 3, mae: 2.8646, rmse: 7.7140, mape: 0.9230, wape: 2.1132
+average, mae: 2.8005, rmse: 7.6633, mape: 0.8918, wape: 2.0132
+epoch 5, u_mean: 0.0345, u_std: 0.1278, u_spatial_var: 0.0089
+epoch 5, lr 0.001000, loss 3.7819, time 221.7 sec
+step 1, mae: 2.7765, rmse: 7.5913, mape: 0.5805, wape: 1.9452
+step 2, mae: 3.0653, rmse: 7.7928, mape: 0.7434, wape: 2.2049
+step 3, mae: 3.1409, rmse: 7.8100, mape: 0.7753, wape: 2.3170
+average, mae: 2.9916, rmse: 7.7304, mape: 0.6983, wape: 2.1505
+epoch 6, lr 0.001000, loss 3.6706, time 227.1 sec
+step 1, mae: 2.5178, rmse: 7.2364, mape: 0.5284, wape: 1.7639
+step 2, mae: 2.5917, rmse: 7.4614, mape: 0.5602, wape: 1.8642
+step 3, mae: 2.6879, rmse: 7.5256, mape: 0.5705, wape: 1.9828
+average, mae: 2.5979, rmse: 7.4067, mape: 0.5527, wape: 1.8676
+epoch 7, lr 0.001000, loss 3.5790, time 226.7 sec
+step 1, mae: 2.4636, rmse: 7.0188, mape: 0.5289, wape: 1.7259
+step 2, mae: 2.5638, rmse: 7.3409, mape: 0.5119, wape: 1.8441
+step 3, mae: 2.5751, rmse: 7.3857, mape: 0.5454, wape: 1.8997
+average, mae: 2.5333, rmse: 7.2476, mape: 0.5286, wape: 1.8211
+epoch 8, lr 0.001000, loss 3.5745, time 227.0 sec
+step 1, mae: 2.4164, rmse: 6.9488, mape: 0.6090, wape: 1.6929
+step 2, mae: 2.5220, rmse: 7.2764, mape: 0.5521, wape: 1.8140
+step 3, mae: 2.5955, rmse: 7.3319, mape: 0.6163, wape: 1.9147
+average, mae: 2.5100, rmse: 7.1849, mape: 0.5924, wape: 1.8044
+epoch 9, lr 0.001000, loss 4.0581, time 226.8 sec
+step 1, mae: 2.5357, rmse: 6.9599, mape: 0.7781, wape: 1.7765
+step 2, mae: 2.6219, rmse: 7.3600, mape: 0.6847, wape: 1.8859
+step 3, mae: 2.6454, rmse: 7.3887, mape: 0.6931, wape: 1.9515
+average, mae: 2.6002, rmse: 7.2357, mape: 0.7193, wape: 1.8692
+epoch 10, u_mean: 0.0338, u_std: 0.1172, u_spatial_var: 0.0069
+epoch 10, lr 0.001000, loss 3.5657, time 226.8 sec
+step 1, mae: 2.3439, rmse: 6.8575, mape: 0.4986, wape: 1.6421
+step 2, mae: 2.4880, rmse: 7.1757, mape: 0.5405, wape: 1.7896
+step 3, mae: 2.5200, rmse: 7.2353, mape: 0.5335, wape: 1.8590
+average, mae: 2.4493, rmse: 7.0886, mape: 0.5240, wape: 1.7608
+epoch 11, lr 0.001000, loss 3.5108, time 226.7 sec
+step 1, mae: 2.4666, rmse: 6.7728, mape: 0.7442, wape: 1.7281
+step 2, mae: 2.5808, rmse: 7.0971, mape: 0.7353, wape: 1.8563
+step 3, mae: 2.5850, rmse: 7.1864, mape: 0.6880, wape: 1.9069
+average, mae: 2.5432, rmse: 7.0180, mape: 0.7229, wape: 1.8283
+epoch 12, lr 0.001000, loss 3.4963, time 226.8 sec
+step 1, mae: 2.4441, rmse: 6.6618, mape: 0.7325, wape: 1.7123
+step 2, mae: 2.5373, rmse: 7.0414, mape: 0.5842, wape: 1.8250
+step 3, mae: 2.5234, rmse: 7.1064, mape: 0.5883, wape: 1.8615
+average, mae: 2.5010, rmse: 6.9360, mape: 0.6361, wape: 1.7979
+epoch 13, lr 0.001000, loss 3.5236, time 227.2 sec
+step 1, mae: 2.3368, rmse: 6.6979, mape: 0.5271, wape: 1.6371
+step 2, mae: 2.6109, rmse: 6.9705, mape: 0.8197, wape: 1.8780
+step 3, mae: 2.7310, rmse: 7.0462, mape: 0.9374, wape: 2.0147
+average, mae: 2.5566, rmse: 6.9039, mape: 0.7584, wape: 1.8379
+epoch 14, lr 0.001000, loss 3.5633, time 226.9 sec
+step 1, mae: 2.7690, rmse: 7.1316, mape: 0.5882, wape: 1.9399
+step 2, mae: 2.5837, rmse: 7.1696, mape: 0.4993, wape: 1.8584
+step 3, mae: 2.5661, rmse: 7.2462, mape: 0.5085, wape: 1.8930
+average, mae: 2.6411, rmse: 7.1818, mape: 0.5326, wape: 1.8986
+epoch 15, u_mean: 0.0348, u_std: 0.1144, u_spatial_var: 0.0043
+epoch 15, lr 0.001000, loss 3.4976, time 226.6 sec
+step 1, mae: 2.3452, rmse: 6.5890, mape: 0.6228, wape: 1.6430
+step 2, mae: 2.4626, rmse: 6.9143, mape: 0.6091, wape: 1.7713
+step 3, mae: 2.5305, rmse: 7.0103, mape: 0.6699, wape: 1.8668
+average, mae: 2.4447, rmse: 6.8371, mape: 0.6336, wape: 1.7575
+epoch 16, lr 0.001000, loss 3.4968, time 227.1 sec
+step 1, mae: 2.3175, rmse: 6.6253, mape: 0.5060, wape: 1.6236
+step 2, mae: 2.5223, rmse: 6.9351, mape: 0.6590, wape: 1.8143
+step 3, mae: 2.5379, rmse: 7.0072, mape: 0.6633, wape: 1.8722
+average, mae: 2.4576, rmse: 6.8550, mape: 0.6082, wape: 1.7667
+epoch 17, lr 0.001000, loss 3.4967, time 226.6 sec
+step 1, mae: 2.4828, rmse: 6.5782, mape: 0.6288, wape: 1.7394
+step 2, mae: 2.5834, rmse: 6.9211, mape: 0.6407, wape: 1.8582
+step 3, mae: 2.6823, rmse: 7.0198, mape: 0.6906, wape: 1.9788
+average, mae: 2.5814, rmse: 6.8391, mape: 0.6529, wape: 1.8557
+epoch 18, lr 0.001000, loss 3.5745, time 227.4 sec
+step 1, mae: 2.4148, rmse: 6.4591, mape: 0.7552, wape: 1.6918
+step 2, mae: 2.5829, rmse: 6.8656, mape: 0.7953, wape: 1.8578
+step 3, mae: 2.6393, rmse: 6.9772, mape: 0.8327, wape: 1.9470
+average, mae: 2.5440, rmse: 6.7672, mape: 0.7939, wape: 1.8288
+epoch 19, lr 0.001000, loss 3.5448, time 226.6 sec
+step 1, mae: 2.3174, rmse: 6.4336, mape: 0.6229, wape: 1.6235
+step 2, mae: 2.4675, rmse: 6.8978, mape: 0.5554, wape: 1.7749
+step 3, mae: 2.5146, rmse: 6.9993, mape: 0.6062, wape: 1.8551
+average, mae: 2.4317, rmse: 6.7772, mape: 0.5950, wape: 1.7481
+epoch 20, u_mean: 0.0360, u_std: 0.1361, u_spatial_var: 0.0075
+epoch 20, lr 0.001000, loss 3.5808, time 226.7 sec
+step 1, mae: 2.9714, rmse: 6.8124, mape: 0.8189, wape: 2.0818
+step 2, mae: 3.0647, rmse: 7.3093, mape: 0.7770, wape: 2.2044
+step 3, mae: 3.2617, rmse: 7.4711, mape: 0.8945, wape: 2.4061
+average, mae: 3.0972, rmse: 7.1982, mape: 0.8296, wape: 2.2265
+epoch 21, lr 0.001000, loss 3.9411, time 227.5 sec
+step 1, mae: 2.3867, rmse: 6.4548, mape: 0.6715, wape: 1.6721
+step 2, mae: 2.6853, rmse: 6.9503, mape: 0.8831, wape: 1.9315
+step 3, mae: 2.7485, rmse: 7.0921, mape: 0.9191, wape: 2.0276
+average, mae: 2.6042, rmse: 6.8332, mape: 0.8227, wape: 1.8721
+epoch 22, lr 0.001000, loss 3.4611, time 226.8 sec
+step 1, mae: 2.2921, rmse: 6.4967, mape: 0.5131, wape: 1.6058
+step 2, mae: 2.4814, rmse: 6.8976, mape: 0.6101, wape: 1.7849
+step 3, mae: 2.5920, rmse: 7.0263, mape: 0.7274, wape: 1.9121
+average, mae: 2.4530, rmse: 6.8067, mape: 0.6153, wape: 1.7634
+epoch 23, lr 0.001000, loss 3.4970, time 226.9 sec
+step 1, mae: 2.3510, rmse: 6.5635, mape: 0.4847, wape: 1.6471
+step 2, mae: 2.5624, rmse: 7.2028, mape: 0.4982, wape: 1.8431
+step 3, mae: 2.5761, rmse: 7.2534, mape: 0.5311, wape: 1.9004
+average, mae: 2.4948, rmse: 7.0085, mape: 0.5043, wape: 1.7935
+epoch 24, lr 0.001000, loss 3.4256, time 226.8 sec
+step 1, mae: 2.3151, rmse: 6.3841, mape: 0.5928, wape: 1.6220
+step 2, mae: 2.5086, rmse: 6.9120, mape: 0.6116, wape: 1.8044
+step 3, mae: 2.5457, rmse: 7.0395, mape: 0.6350, wape: 1.8780
+average, mae: 2.4548, rmse: 6.7797, mape: 0.6128, wape: 1.7647
+epoch 25, u_mean: 0.0388, u_std: 0.1336, u_spatial_var: 0.0045
+epoch 25, lr 0.001000, loss 3.4443, time 227.0 sec
+step 1, mae: 2.4419, rmse: 6.2982, mape: 0.7944, wape: 1.7108
+step 2, mae: 2.6273, rmse: 6.8890, mape: 0.8132, wape: 1.8898
+step 3, mae: 2.6796, rmse: 7.0288, mape: 0.8568, wape: 1.9767
+average, mae: 2.5812, rmse: 6.7408, mape: 0.8210, wape: 1.8555
+epoch 26, lr 0.000100, loss 3.4276, time 227.1 sec
+step 1, mae: 2.2763, rmse: 6.2909, mape: 0.5751, wape: 1.5947
+step 2, mae: 2.4937, rmse: 6.8654, mape: 0.6279, wape: 1.7937
+step 3, mae: 2.5563, rmse: 7.0325, mape: 0.6625, wape: 1.8858
+average, mae: 2.4400, rmse: 6.7317, mape: 0.6212, wape: 1.7541
+epoch 27, lr 0.000100, loss 3.3578, time 226.9 sec
+step 1, mae: 2.2530, rmse: 6.3327, mape: 0.4965, wape: 1.5784
+step 2, mae: 2.4662, rmse: 6.8902, mape: 0.5416, wape: 1.7739
+step 3, mae: 2.5332, rmse: 7.0840, mape: 0.5726, wape: 1.8687
+average, mae: 2.4154, rmse: 6.7709, mape: 0.5363, wape: 1.7364
+epoch 28, lr 0.000100, loss 3.3253, time 226.6 sec
+step 1, mae: 2.2658, rmse: 6.3600, mape: 0.4908, wape: 1.5874
+step 2, mae: 2.4651, rmse: 6.8834, mape: 0.5499, wape: 1.7731
+step 3, mae: 2.5354, rmse: 7.0889, mape: 0.5727, wape: 1.8704
+average, mae: 2.4201, rmse: 6.7791, mape: 0.5372, wape: 1.7398
+epoch 29, lr 0.000100, loss 3.3456, time 227.1 sec
+step 1, mae: 2.2510, rmse: 6.3173, mape: 0.5040, wape: 1.5770
+step 2, mae: 2.4688, rmse: 6.8796, mape: 0.5478, wape: 1.7758
+step 3, mae: 2.5294, rmse: 7.0761, mape: 0.5703, wape: 1.8659
+average, mae: 2.4144, rmse: 6.7598, mape: 0.5402, wape: 1.7356
+epoch 30, u_mean: 0.0364, u_std: 0.1406, u_spatial_var: 0.0082
+epoch 30, lr 0.000100, loss 3.3085, time 226.8 sec
+step 1, mae: 2.2755, rmse: 6.2924, mape: 0.5785, wape: 1.5942
+step 2, mae: 2.4881, rmse: 6.8594, mape: 0.6121, wape: 1.7896
+step 3, mae: 2.5550, rmse: 7.0271, mape: 0.6568, wape: 1.8849
+average, mae: 2.4375, rmse: 6.7283, mape: 0.6152, wape: 1.7522
+epoch 31, lr 0.000100, loss 3.3098, time 226.9 sec
+step 1, mae: 2.2692, rmse: 6.3228, mape: 0.5002, wape: 1.5898
+step 2, mae: 2.5038, rmse: 6.9014, mape: 0.5477, wape: 1.8009
+step 3, mae: 2.5412, rmse: 7.0789, mape: 0.5607, wape: 1.8746
+average, mae: 2.4360, rmse: 6.7699, mape: 0.5358, wape: 1.7512
+epoch 32, lr 0.000100, loss 3.3404, time 226.6 sec
+step 1, mae: 2.2463, rmse: 6.2972, mape: 0.5176, wape: 1.5737
+step 2, mae: 2.4719, rmse: 6.8551, mape: 0.5769, wape: 1.7780
+step 3, mae: 2.5289, rmse: 7.0305, mape: 0.6046, wape: 1.8656
+average, mae: 2.4136, rmse: 6.7295, mape: 0.5657, wape: 1.7351
+epoch 33, lr 0.000100, loss 3.3118, time 227.0 sec
+step 1, mae: 2.2434, rmse: 6.2921, mape: 0.5085, wape: 1.5717
+step 2, mae: 2.4663, rmse: 6.8613, mape: 0.5536, wape: 1.7740
+step 3, mae: 2.5184, rmse: 7.0264, mape: 0.5854, wape: 1.8578
+average, mae: 2.4073, rmse: 6.7286, mape: 0.5486, wape: 1.7306
+epoch 34, lr 0.000100, loss 3.3114, time 227.1 sec
+step 1, mae: 2.2478, rmse: 6.2817, mape: 0.5108, wape: 1.5748
+step 2, mae: 2.4748, rmse: 6.8570, mape: 0.5569, wape: 1.7801
+step 3, mae: 2.5265, rmse: 7.0308, mape: 0.5813, wape: 1.8638
+average, mae: 2.4143, rmse: 6.7253, mape: 0.5491, wape: 1.7356
+epoch 35, u_mean: 0.0447, u_std: 0.1470, u_spatial_var: 0.0072
+epoch 35, lr 0.000100, loss 3.3389, time 226.9 sec
+step 1, mae: 2.2460, rmse: 6.2716, mape: 0.5232, wape: 1.5735
+step 2, mae: 2.4699, rmse: 6.8494, mape: 0.5690, wape: 1.7765
+step 3, mae: 2.5220, rmse: 7.0199, mape: 0.5954, wape: 1.8605
+average, mae: 2.4106, rmse: 6.7158, mape: 0.5620, wape: 1.7329
+epoch 36, lr 0.000100, loss 3.3312, time 228.7 sec
+step 1, mae: 2.2429, rmse: 6.2590, mape: 0.5310, wape: 1.5713
+step 2, mae: 2.4663, rmse: 6.8347, mape: 0.5742, wape: 1.7740
+step 3, mae: 2.5193, rmse: 6.9988, mape: 0.6028, wape: 1.8585
+average, mae: 2.4074, rmse: 6.6996, mape: 0.5688, wape: 1.7306
+epoch 37, lr 0.000100, loss 3.3275, time 227.3 sec
+step 1, mae: 2.2441, rmse: 6.2519, mape: 0.5244, wape: 1.5722
+step 2, mae: 2.4682, rmse: 6.8460, mape: 0.5590, wape: 1.7754
+step 3, mae: 2.5219, rmse: 7.0124, mape: 0.5913, wape: 1.8604
+average, mae: 2.4093, rmse: 6.7058, mape: 0.5577, wape: 1.7320
+epoch 38, lr 0.000100, loss 3.3359, time 226.7 sec
+step 1, mae: 2.3848, rmse: 6.3605, mape: 0.5386, wape: 1.6707
+step 2, mae: 2.5939, rmse: 6.9373, mape: 0.5660, wape: 1.8658
+step 3, mae: 2.6123, rmse: 7.0905, mape: 0.5710, wape: 1.9271
+average, mae: 2.5286, rmse: 6.7980, mape: 0.5583, wape: 1.8178
+epoch 39, lr 0.000100, loss 3.3493, time 226.9 sec
+step 1, mae: 2.2561, rmse: 6.2759, mape: 0.5073, wape: 1.5806
+step 2, mae: 2.4766, rmse: 6.8571, mape: 0.5484, wape: 1.7814
+step 3, mae: 2.5271, rmse: 7.0232, mape: 0.5734, wape: 1.8643
+average, mae: 2.4179, rmse: 6.7209, mape: 0.5426, wape: 1.7382
+epoch 40, u_mean: 0.0406, u_std: 0.1337, u_spatial_var: 0.0040
+epoch 40, lr 0.000010, loss 3.3208, time 226.7 sec
+step 1, mae: 2.2447, rmse: 6.2610, mape: 0.5202, wape: 1.5726
+step 2, mae: 2.4708, rmse: 6.8399, mape: 0.5699, wape: 1.7772
+step 3, mae: 2.5256, rmse: 7.0052, mape: 0.5997, wape: 1.8632
+average, mae: 2.4116, rmse: 6.7042, mape: 0.5627, wape: 1.7337
+epoch 41, lr 0.000010, loss 3.2832, time 226.8 sec
+step 1, mae: 2.2456, rmse: 6.2665, mape: 0.5151, wape: 1.5732
+step 2, mae: 2.4705, rmse: 6.8444, mape: 0.5635, wape: 1.7770
+step 3, mae: 2.5254, rmse: 7.0117, mape: 0.5928, wape: 1.8630
+average, mae: 2.4118, rmse: 6.7097, mape: 0.5566, wape: 1.7338
+epoch 42, lr 0.000010, loss 3.2644, time 226.7 sec
+step 1, mae: 2.2441, rmse: 6.2617, mape: 0.5189, wape: 1.5722
+step 2, mae: 2.4698, rmse: 6.8415, mape: 0.5655, wape: 1.7765
+step 3, mae: 2.5252, rmse: 7.0088, mape: 0.5957, wape: 1.8629
+average, mae: 2.4110, rmse: 6.7062, mape: 0.5595, wape: 1.7332
+epoch 43, lr 0.000010, loss 3.3259, time 226.8 sec
+step 1, mae: 2.2443, rmse: 6.2580, mape: 0.5197, wape: 1.5724
+step 2, mae: 2.4691, rmse: 6.8391, mape: 0.5644, wape: 1.7760
+step 3, mae: 2.5241, rmse: 7.0050, mape: 0.5954, wape: 1.8620
+average, mae: 2.4104, rmse: 6.7029, mape: 0.5593, wape: 1.7328
+epoch 44, lr 0.000010, loss 3.3116, time 226.9 sec
+step 1, mae: 2.2443, rmse: 6.2609, mape: 0.5199, wape: 1.5723
+step 2, mae: 2.4692, rmse: 6.8410, mape: 0.5640, wape: 1.7760
+step 3, mae: 2.5245, rmse: 7.0065, mape: 0.5957, wape: 1.8623
+average, mae: 2.4106, rmse: 6.7050, mape: 0.5593, wape: 1.7329
+epoch 45, u_mean: 0.0429, u_std: 0.1419, u_spatial_var: 0.0059
+epoch 45, lr 0.000010, loss 3.2659, time 227.2 sec
+step 1, mae: 2.2457, rmse: 6.2640, mape: 0.5135, wape: 1.5733
+step 2, mae: 2.4683, rmse: 6.8439, mape: 0.5548, wape: 1.7755
+step 3, mae: 2.5222, rmse: 7.0093, mape: 0.5854, wape: 1.8606
+average, mae: 2.4100, rmse: 6.7079, mape: 0.5507, wape: 1.7325
+epoch 46, lr 0.000002, loss 3.3117, time 226.7 sec
+step 1, mae: 2.2446, rmse: 6.2615, mape: 0.5161, wape: 1.5726
+step 2, mae: 2.4679, rmse: 6.8414, mape: 0.5582, wape: 1.7751
+step 3, mae: 2.5226, rmse: 7.0066, mape: 0.5899, wape: 1.8609
+average, mae: 2.4096, rmse: 6.7053, mape: 0.5542, wape: 1.7322
+epoch 47, lr 0.000002, loss 3.2997, time 227.1 sec
+step 1, mae: 2.2442, rmse: 6.2596, mape: 0.5183, wape: 1.5722
+step 2, mae: 2.4677, rmse: 6.8397, mape: 0.5607, wape: 1.7750
+step 3, mae: 2.5230, rmse: 7.0052, mape: 0.5927, wape: 1.8612
+average, mae: 2.4096, rmse: 6.7037, mape: 0.5567, wape: 1.7322
+epoch 48, lr 0.000002, loss 3.2899, time 226.6 sec
+step 1, mae: 2.2443, rmse: 6.2602, mape: 0.5174, wape: 1.5723
+step 2, mae: 2.4677, rmse: 6.8396, mape: 0.5605, wape: 1.7750
+step 3, mae: 2.5229, rmse: 7.0051, mape: 0.5923, wape: 1.8612
+average, mae: 2.4096, rmse: 6.7038, mape: 0.5562, wape: 1.7322
+epoch 49, lr 0.000002, loss 3.3038, time 227.0 sec
+step 1, mae: 2.2444, rmse: 6.2603, mape: 0.5169, wape: 1.5724
+step 2, mae: 2.4675, rmse: 6.8392, mape: 0.5601, wape: 1.7748
+step 3, mae: 2.5226, rmse: 7.0048, mape: 0.5916, wape: 1.8609
+average, mae: 2.4095, rmse: 6.7036, mape: 0.5557, wape: 1.7321
+epoch 50, u_mean: 0.0429, u_std: 0.1516, u_spatial_var: 0.0109
+epoch 50, lr 0.000002, loss 3.3000, time 226.3 sec
+step 1, mae: 2.2442, rmse: 6.2594, mape: 0.5176, wape: 1.5723
+step 2, mae: 2.4673, rmse: 6.8382, mape: 0.5612, wape: 1.7747
+step 3, mae: 2.5227, rmse: 7.0039, mape: 0.5928, wape: 1.8610
+average, mae: 2.4093, rmse: 6.7027, mape: 0.5567, wape: 1.7320
+train end....
+step 1, mae: 2.2434, rmse: 6.2921, mape: 0.5085, wape: 1.5717
+step 2, mae: 2.4663, rmse: 6.8613, mape: 0.5536, wape: 1.7740
+step 3, mae: 2.5184, rmse: 7.0264, mape: 0.5854, wape: 1.8578
+average, mae: 2.4073, rmse: 6.7286, mape: 0.5486, wape: 1.7306
+
+
+results:
+step 1, mae 2.2824, rmse 6.4700, mape 0.5418
+step 1, mae 0.0759, rmse 0.2214, mape 0.0365
+step 2, mae 2.4163, rmse 6.7892, mape 0.5600
+step 2, mae 0.0890, rmse 0.2681, mape 0.0277
+step 3, mae 2.4442, rmse 6.9063, mape 0.5813
+step 3, mae 0.0735, rmse 0.2140, mape 0.0277
+step 4, mae 2.3798, rmse 6.7219, mape 0.5607
+step 4, mae 0.0701, rmse 0.2144, mape 0.0227
+average, mae 2.3798, rmse 6.7219, mape 0.5607
+average, mae 0.0701, rmse 0.2144, mape 0.0227
